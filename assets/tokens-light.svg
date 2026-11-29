@@ -4,20 +4,20 @@
 <style>.a{animation:up .6s cubic-bezier(.2,.7,.2,1) both}.g{transform-box:fill-box;transform-origin:50% 100%;animation:grow .7s cubic-bezier(.2,.7,.2,1) both}.h{animation:fade .4s ease-out both}.m{transform-box:fill-box;transform-origin:0 50%;animation:sweep .9s cubic-bezier(.2,.7,.2,1) both}@keyframes up{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}@keyframes grow{from{transform:scaleY(0)}to{transform:scaleY(1)}}@keyframes fade{from{opacity:0}to{opacity:1}}@keyframes sweep{from{transform:scaleX(0)}to{transform:scaleX(1)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
 <rect x="0.5" y="0.5" width="879" height="519" rx="12" fill="#faf9f5" stroke="#e3dfd3"/>
 <text x="28.0" y="46.0" font-size="22" font-weight="600" fill="#141413" text-anchor="start" font-family="'Tiempos Headline', 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, 'Times New Roman', serif">Coding agent usage</text>
-<text x="852.0" y="44.0" font-size="12" font-weight="400" fill="#87867f" text-anchor="end">since Oct 20, 2026 · updated Nov 29, 23:50 (UTC+8)</text>
+<text x="852.0" y="44.0" font-size="12" font-weight="400" fill="#87867f" text-anchor="end">since Oct 20, 2026 · updated Nov 30, 00:51 (UTC+8)</text>
 <text x="28.0" y="114.0" font-size="58" font-weight="500" fill="#141413" text-anchor="start" class="a" font-family="'Tiempos Headline', 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, 'Times New Roman', serif">189B</text>
 <text x="28.0" y="136.0" font-size="13" font-weight="400" fill="#5e5d59" text-anchor="start" class="a" style="animation-delay:80ms">tokens processed</text>
 <line x1="220.0" y1="78" x2="220.0" y2="136" stroke="#ebe8df"/>
-<text x="234.0" y="112.0" font-size="27" font-weight="500" fill="#141413" text-anchor="start" class="a" font-family="'Tiempos Headline', 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, 'Times New Roman', serif" style="animation-delay:120ms">885M</text>
+<text x="234.0" y="112.0" font-size="27" font-weight="500" fill="#141413" text-anchor="start" class="a" font-family="'Tiempos Headline', 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, 'Times New Roman', serif" style="animation-delay:120ms">886M</text>
 <text x="234.0" y="136.0" font-size="12" font-weight="400" fill="#5e5d59" text-anchor="start" class="a" style="animation-delay:160ms">output tokens</text>
 <line x1="346.4" y1="78" x2="346.4" y2="136" stroke="#ebe8df"/>
-<text x="360.4" y="112.0" font-size="27" font-weight="500" fill="#141413" text-anchor="start" class="a" font-family="'Tiempos Headline', 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, 'Times New Roman', serif" style="animation-delay:190ms">585.3k</text>
+<text x="360.4" y="112.0" font-size="27" font-weight="500" fill="#141413" text-anchor="start" class="a" font-family="'Tiempos Headline', 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, 'Times New Roman', serif" style="animation-delay:190ms">585.4k</text>
 <text x="360.4" y="136.0" font-size="12" font-weight="400" fill="#5e5d59" text-anchor="start" class="a" style="animation-delay:230ms">API calls</text>
 <line x1="472.8" y1="78" x2="472.8" y2="136" stroke="#ebe8df"/>
-<text x="486.8" y="112.0" font-size="27" font-weight="500" fill="#141413" text-anchor="start" class="a" font-family="'Tiempos Headline', 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, 'Times New Roman', serif" style="animation-delay:260ms">2,928</text>
+<text x="486.8" y="112.0" font-size="27" font-weight="500" fill="#141413" text-anchor="start" class="a" font-family="'Tiempos Headline', 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, 'Times New Roman', serif" style="animation-delay:260ms">2,934</text>
 <text x="486.8" y="136.0" font-size="12" font-weight="400" fill="#5e5d59" text-anchor="start" class="a" style="animation-delay:300ms">sessions</text>
 <line x1="599.2" y1="78" x2="599.2" y2="136" stroke="#ebe8df"/>
-<text x="613.2" y="112.0" font-size="27" font-weight="500" fill="#141413" text-anchor="start" class="a" font-family="'Tiempos Headline', 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, 'Times New Roman', serif" style="animation-delay:330ms">41</text>
+<text x="613.2" y="112.0" font-size="27" font-weight="500" fill="#141413" text-anchor="start" class="a" font-family="'Tiempos Headline', 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, 'Times New Roman', serif" style="animation-delay:330ms">42</text>
 <text x="613.2" y="136.0" font-size="12" font-weight="400" fill="#5e5d59" text-anchor="start" class="a" style="animation-delay:370ms">active days</text>
 <line x1="725.6" y1="78" x2="725.6" y2="136" stroke="#ebe8df"/>
 <text x="739.6" y="112.0" font-size="27" font-weight="500" fill="#141413" text-anchor="start" class="a" font-family="'Tiempos Headline', 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, 'Times New Roman', serif" style="animation-delay:400ms">96.6%</text>
@@ -32,41 +32,41 @@
 <line x1="72" y1="200.0" x2="516" y2="200.0" stroke="#ebe8df"/>
 <text x="64.0" y="204.0" font-size="11" font-weight="400" fill="#87867f" text-anchor="end">15B</text>
 <g fill="#d97757">
-<path class="g" style="animation-delay:350ms" d="M73.0,370.0 V351.2 Q73.0,347.2 77.0,347.2 H81.8 Q85.8,347.2 85.8,351.2 V370.0 Z"/>
-<path class="g" style="animation-delay:372ms" d="M87.8,370.0 V334.9 Q87.8,330.9 91.8,330.9 H96.6 Q100.6,330.9 100.6,334.9 V370.0 Z"/>
-<path class="g" style="animation-delay:394ms" d="M102.6,370.0 V305.7 Q102.6,301.7 106.6,301.7 H111.4 Q115.4,301.7 115.4,305.7 V370.0 Z"/>
-<path class="g" style="animation-delay:416ms" d="M117.4,370.0 V307.2 Q117.4,303.2 121.4,303.2 H126.2 Q130.2,303.2 130.2,307.2 V370.0 Z"/>
-<path class="g" style="animation-delay:438ms" d="M132.2,370.0 V306.8 Q132.2,302.8 136.2,302.8 H141.0 Q145.0,302.8 145.0,306.8 V370.0 Z"/>
-<path class="g" style="animation-delay:460ms" d="M147.0,370.0 V305.3 Q147.0,301.3 151.0,301.3 H155.8 Q159.8,301.3 159.8,305.3 V370.0 Z"/>
-<path class="g" style="animation-delay:482ms" d="M161.8,370.0 V311.1 Q161.8,307.1 165.8,307.1 H170.6 Q174.6,307.1 174.6,311.1 V370.0 Z"/>
-<path class="g" style="animation-delay:504ms" d="M176.6,370.0 V325.7 Q176.6,321.7 180.6,321.7 H185.4 Q189.4,321.7 189.4,325.7 V370.0 Z"/>
-<path class="g" style="animation-delay:526ms" d="M191.4,370.0 V300.1 Q191.4,296.1 195.4,296.1 H200.2 Q204.2,296.1 204.2,300.1 V370.0 Z"/>
-<path class="g" style="animation-delay:548ms" d="M206.2,370.0 V318.2 Q206.2,314.2 210.2,314.2 H215.0 Q219.0,314.2 219.0,318.2 V370.0 Z"/>
-<path class="g" style="animation-delay:570ms" d="M221.0,370.0 V282.6 Q221.0,278.6 225.0,278.6 H229.8 Q233.8,278.6 233.8,282.6 V370.0 Z"/>
-<path class="g" style="animation-delay:592ms" d="M235.8,370.0 V320.6 Q235.8,316.6 239.8,316.6 H244.6 Q248.6,316.6 248.6,320.6 V370.0 Z"/>
-<path class="g" style="animation-delay:614ms" d="M250.6,370.0 V316.7 Q250.6,312.7 254.6,312.7 H259.4 Q263.4,312.7 263.4,316.7 V370.0 Z"/>
-<path class="g" style="animation-delay:636ms" d="M265.4,370.0 V340.5 Q265.4,336.5 269.4,336.5 H274.2 Q278.2,336.5 278.2,340.5 V370.0 Z"/>
-<path class="g" style="animation-delay:658ms" d="M280.2,370.0 V347.1 Q280.2,343.1 284.2,343.1 H289.0 Q293.0,343.1 293.0,347.1 V370.0 Z"/>
-<path class="g" style="animation-delay:680ms" d="M295.0,370.0 V342.9 Q295.0,338.9 299.0,338.9 H303.8 Q307.8,338.9 307.8,342.9 V370.0 Z"/>
-<path class="g" style="animation-delay:702ms" d="M309.8,370.0 V313.8 Q309.8,309.8 313.8,309.8 H318.6 Q322.6,309.8 322.6,313.8 V370.0 Z"/>
-<path class="g" style="animation-delay:724ms" d="M324.6,370.0 V298.4 Q324.6,294.4 328.6,294.4 H333.4 Q337.4,294.4 337.4,298.4 V370.0 Z"/>
-<path class="g" style="animation-delay:746ms" d="M339.4,370.0 V280.9 Q339.4,276.9 343.4,276.9 H348.2 Q352.2,276.9 352.2,280.9 V370.0 Z"/>
-<path class="g" style="animation-delay:768ms" d="M354.2,370.0 V345.5 Q354.2,341.5 358.2,341.5 H363.0 Q367.0,341.5 367.0,345.5 V370.0 Z"/>
-<path class="g" style="animation-delay:790ms" d="M369.0,370.0 V351.9 Q369.0,347.9 373.0,347.9 H377.8 Q381.8,347.9 381.8,351.9 V370.0 Z"/>
-<path class="g" style="animation-delay:812ms" d="M383.8,370.0 V305.9 Q383.8,301.9 387.8,301.9 H392.6 Q396.6,301.9 396.6,305.9 V370.0 Z"/>
-<path class="g" style="animation-delay:834ms" d="M398.6,370.0 V302.1 Q398.6,298.1 402.6,298.1 H407.4 Q411.4,298.1 411.4,302.1 V370.0 Z"/>
-<path class="g" style="animation-delay:856ms" d="M413.4,370.0 V339.8 Q413.4,335.8 417.4,335.8 H422.2 Q426.2,335.8 426.2,339.8 V370.0 Z"/>
-<path class="g" style="animation-delay:878ms" d="M428.2,370.0 V299.7 Q428.2,295.7 432.2,295.7 H437.0 Q441.0,295.7 441.0,299.7 V370.0 Z"/>
-<path class="g" style="animation-delay:900ms" d="M443.0,370.0 V306.7 Q443.0,302.7 447.0,302.7 H451.8 Q455.8,302.7 455.8,306.7 V370.0 Z"/>
-<path class="g" style="animation-delay:922ms" d="M457.8,370.0 V229.2 Q457.8,225.2 461.8,225.2 H466.6 Q470.6,225.2 470.6,229.2 V370.0 Z"/>
-<path class="g" style="animation-delay:944ms" d="M472.6,370.0 V250.0 Q472.6,246.0 476.6,246.0 H481.4 Q485.4,246.0 485.4,250.0 V370.0 Z"/>
-<path class="g" style="animation-delay:966ms" d="M487.4,370.0 V296.1 Q487.4,292.1 491.4,292.1 H496.2 Q500.2,292.1 500.2,296.1 V370.0 Z"/>
-<path class="g" style="animation-delay:988ms" d="M502.2,370.0 V345.6 Q502.2,341.6 506.2,341.6 H511.0 Q515.0,341.6 515.0,345.6 V370.0 Z"/>
+<path class="g" style="animation-delay:350ms" d="M73.0,370.0 V334.9 Q73.0,330.9 77.0,330.9 H81.8 Q85.8,330.9 85.8,334.9 V370.0 Z"/>
+<path class="g" style="animation-delay:372ms" d="M87.8,370.0 V305.7 Q87.8,301.7 91.8,301.7 H96.6 Q100.6,301.7 100.6,305.7 V370.0 Z"/>
+<path class="g" style="animation-delay:394ms" d="M102.6,370.0 V307.2 Q102.6,303.2 106.6,303.2 H111.4 Q115.4,303.2 115.4,307.2 V370.0 Z"/>
+<path class="g" style="animation-delay:416ms" d="M117.4,370.0 V306.8 Q117.4,302.8 121.4,302.8 H126.2 Q130.2,302.8 130.2,306.8 V370.0 Z"/>
+<path class="g" style="animation-delay:438ms" d="M132.2,370.0 V305.3 Q132.2,301.3 136.2,301.3 H141.0 Q145.0,301.3 145.0,305.3 V370.0 Z"/>
+<path class="g" style="animation-delay:460ms" d="M147.0,370.0 V311.1 Q147.0,307.1 151.0,307.1 H155.8 Q159.8,307.1 159.8,311.1 V370.0 Z"/>
+<path class="g" style="animation-delay:482ms" d="M161.8,370.0 V325.7 Q161.8,321.7 165.8,321.7 H170.6 Q174.6,321.7 174.6,325.7 V370.0 Z"/>
+<path class="g" style="animation-delay:504ms" d="M176.6,370.0 V300.1 Q176.6,296.1 180.6,296.1 H185.4 Q189.4,296.1 189.4,300.1 V370.0 Z"/>
+<path class="g" style="animation-delay:526ms" d="M191.4,370.0 V318.2 Q191.4,314.2 195.4,314.2 H200.2 Q204.2,314.2 204.2,318.2 V370.0 Z"/>
+<path class="g" style="animation-delay:548ms" d="M206.2,370.0 V282.6 Q206.2,278.6 210.2,278.6 H215.0 Q219.0,278.6 219.0,282.6 V370.0 Z"/>
+<path class="g" style="animation-delay:570ms" d="M221.0,370.0 V320.6 Q221.0,316.6 225.0,316.6 H229.8 Q233.8,316.6 233.8,320.6 V370.0 Z"/>
+<path class="g" style="animation-delay:592ms" d="M235.8,370.0 V316.7 Q235.8,312.7 239.8,312.7 H244.6 Q248.6,312.7 248.6,316.7 V370.0 Z"/>
+<path class="g" style="animation-delay:614ms" d="M250.6,370.0 V340.5 Q250.6,336.5 254.6,336.5 H259.4 Q263.4,336.5 263.4,340.5 V370.0 Z"/>
+<path class="g" style="animation-delay:636ms" d="M265.4,370.0 V347.1 Q265.4,343.1 269.4,343.1 H274.2 Q278.2,343.1 278.2,347.1 V370.0 Z"/>
+<path class="g" style="animation-delay:658ms" d="M280.2,370.0 V342.9 Q280.2,338.9 284.2,338.9 H289.0 Q293.0,338.9 293.0,342.9 V370.0 Z"/>
+<path class="g" style="animation-delay:680ms" d="M295.0,370.0 V313.8 Q295.0,309.8 299.0,309.8 H303.8 Q307.8,309.8 307.8,313.8 V370.0 Z"/>
+<path class="g" style="animation-delay:702ms" d="M309.8,370.0 V298.4 Q309.8,294.4 313.8,294.4 H318.6 Q322.6,294.4 322.6,298.4 V370.0 Z"/>
+<path class="g" style="animation-delay:724ms" d="M324.6,370.0 V280.9 Q324.6,276.9 328.6,276.9 H333.4 Q337.4,276.9 337.4,280.9 V370.0 Z"/>
+<path class="g" style="animation-delay:746ms" d="M339.4,370.0 V345.5 Q339.4,341.5 343.4,341.5 H348.2 Q352.2,341.5 352.2,345.5 V370.0 Z"/>
+<path class="g" style="animation-delay:768ms" d="M354.2,370.0 V351.9 Q354.2,347.9 358.2,347.9 H363.0 Q367.0,347.9 367.0,351.9 V370.0 Z"/>
+<path class="g" style="animation-delay:790ms" d="M369.0,370.0 V305.9 Q369.0,301.9 373.0,301.9 H377.8 Q381.8,301.9 381.8,305.9 V370.0 Z"/>
+<path class="g" style="animation-delay:812ms" d="M383.8,370.0 V302.1 Q383.8,298.1 387.8,298.1 H392.6 Q396.6,298.1 396.6,302.1 V370.0 Z"/>
+<path class="g" style="animation-delay:834ms" d="M398.6,370.0 V339.8 Q398.6,335.8 402.6,335.8 H407.4 Q411.4,335.8 411.4,339.8 V370.0 Z"/>
+<path class="g" style="animation-delay:856ms" d="M413.4,370.0 V299.7 Q413.4,295.7 417.4,295.7 H422.2 Q426.2,295.7 426.2,299.7 V370.0 Z"/>
+<path class="g" style="animation-delay:878ms" d="M428.2,370.0 V306.7 Q428.2,302.7 432.2,302.7 H437.0 Q441.0,302.7 441.0,306.7 V370.0 Z"/>
+<path class="g" style="animation-delay:900ms" d="M443.0,370.0 V229.2 Q443.0,225.2 447.0,225.2 H451.8 Q455.8,225.2 455.8,229.2 V370.0 Z"/>
+<path class="g" style="animation-delay:922ms" d="M457.8,370.0 V250.0 Q457.8,246.0 461.8,246.0 H466.6 Q470.6,246.0 470.6,250.0 V370.0 Z"/>
+<path class="g" style="animation-delay:944ms" d="M472.6,370.0 V296.1 Q472.6,292.1 476.6,292.1 H481.4 Q485.4,292.1 485.4,296.1 V370.0 Z"/>
+<path class="g" style="animation-delay:966ms" d="M487.4,370.0 V345.5 Q487.4,341.5 491.4,341.5 H496.2 Q500.2,341.5 500.2,345.5 V370.0 Z"/>
+<path class="g" style="animation-delay:988ms" d="M502.2,370.0 V370.0 Q502.2,368.0 504.2,368.0 H513.0 Q515.0,368.0 515.0,370.0 V370.0 Z"/>
 </g>
-<text x="464.2" y="219.2" font-size="11" font-weight="600" fill="#141413" text-anchor="middle" class="a" style="animation-delay:1100ms">12.8B</text>
-<text x="79.4" y="386.0" font-size="11" font-weight="400" fill="#87867f" text-anchor="middle">Oct 31</text>
-<text x="286.6" y="386.0" font-size="11" font-weight="400" fill="#87867f" text-anchor="middle">Nov 14</text>
-<text x="508.6" y="386.0" font-size="11" font-weight="400" fill="#87867f" text-anchor="middle">Nov 29</text>
+<text x="449.4" y="219.2" font-size="11" font-weight="600" fill="#141413" text-anchor="middle" class="a" style="animation-delay:1100ms">12.8B</text>
+<text x="79.4" y="386.0" font-size="11" font-weight="400" fill="#87867f" text-anchor="middle">Nov 01</text>
+<text x="286.6" y="386.0" font-size="11" font-weight="400" fill="#87867f" text-anchor="middle">Nov 15</text>
+<text x="508.6" y="386.0" font-size="11" font-weight="400" fill="#87867f" text-anchor="middle">Nov 30</text>
 <text x="568.0" y="184.0" font-size="11" font-weight="400" fill="#87867f" text-anchor="start" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" letter-spacing="1">ACTIVITY · LAST 26 WEEKS</text>
 <rect class="h" style="animation-delay:400ms" x="568" y="200" width="9" height="9" rx="2" fill="#efede5"/>
 <rect class="h" style="animation-delay:400ms" x="568" y="211" width="9" height="9" rx="2" fill="#efede5"/>
@@ -202,63 +202,56 @@
 <rect class="h" style="animation-delay:796ms" x="766" y="255" width="9" height="9" rx="2" fill="#efede5"/>
 <rect class="h" style="animation-delay:796ms" x="766" y="266" width="9" height="9" rx="2" fill="#efede5"/>
 <rect class="h" style="animation-delay:818ms" x="777" y="200" width="9" height="9" rx="2" fill="#efede5"/>
-<rect class="h" style="animation-delay:818ms" x="777" y="211" width="9" height="9" rx="2" fill="#efede5"/>
-<rect class="h" style="animation-delay:818ms" x="777" y="222" width="9" height="9" rx="2" fill="#efede5"/>
-<rect class="h" style="animation-delay:818ms" x="777" y="233" width="9" height="9" rx="2" fill="#efede5"/>
-<rect class="h" style="animation-delay:818ms" x="777" y="244" width="9" height="9" rx="2" fill="#efede5"/>
-<rect class="h" style="animation-delay:818ms" x="777" y="255" width="9" height="9" rx="2" fill="#efede5"/>
-<rect class="h" style="animation-delay:818ms" x="777" y="266" width="9" height="9" rx="2" fill="#efede5"/>
-<rect class="h" style="animation-delay:840ms" x="788" y="200" width="9" height="9" rx="2" fill="#efede5"/>
-<rect class="h" style="animation-delay:840ms" x="788" y="211" width="9" height="9" rx="2" fill="#f3d9cc"/>
-<rect class="h" style="animation-delay:840ms" x="788" y="222" width="9" height="9" rx="2" fill="#f3d9cc"/>
-<rect class="h" style="animation-delay:840ms" x="788" y="233" width="9" height="9" rx="2" fill="#f3d9cc"/>
-<rect class="h" style="animation-delay:840ms" x="788" y="244" width="9" height="9" rx="2" fill="#f3d9cc"/>
+<rect class="h" style="animation-delay:818ms" x="777" y="211" width="9" height="9" rx="2" fill="#f3d9cc"/>
+<rect class="h" style="animation-delay:818ms" x="777" y="222" width="9" height="9" rx="2" fill="#f3d9cc"/>
+<rect class="h" style="animation-delay:818ms" x="777" y="233" width="9" height="9" rx="2" fill="#f3d9cc"/>
+<rect class="h" style="animation-delay:818ms" x="777" y="244" width="9" height="9" rx="2" fill="#f3d9cc"/>
+<rect class="h" style="animation-delay:818ms" x="777" y="255" width="9" height="9" rx="2" fill="#f3d9cc"/>
+<rect class="h" style="animation-delay:818ms" x="777" y="266" width="9" height="9" rx="2" fill="#eab79f"/>
+<rect class="h" style="animation-delay:840ms" x="788" y="200" width="9" height="9" rx="2" fill="#eab79f"/>
+<rect class="h" style="animation-delay:840ms" x="788" y="211" width="9" height="9" rx="2" fill="#df9174"/>
+<rect class="h" style="animation-delay:840ms" x="788" y="222" width="9" height="9" rx="2" fill="#eab79f"/>
+<rect class="h" style="animation-delay:840ms" x="788" y="233" width="9" height="9" rx="2" fill="#eab79f"/>
+<rect class="h" style="animation-delay:840ms" x="788" y="244" width="9" height="9" rx="2" fill="#eab79f"/>
 <rect class="h" style="animation-delay:840ms" x="788" y="255" width="9" height="9" rx="2" fill="#f3d9cc"/>
 <rect class="h" style="animation-delay:840ms" x="788" y="266" width="9" height="9" rx="2" fill="#eab79f"/>
-<rect class="h" style="animation-delay:862ms" x="799" y="200" width="9" height="9" rx="2" fill="#eab79f"/>
+<rect class="h" style="animation-delay:862ms" x="799" y="200" width="9" height="9" rx="2" fill="#c96a47"/>
 <rect class="h" style="animation-delay:862ms" x="799" y="211" width="9" height="9" rx="2" fill="#df9174"/>
-<rect class="h" style="animation-delay:862ms" x="799" y="222" width="9" height="9" rx="2" fill="#eab79f"/>
-<rect class="h" style="animation-delay:862ms" x="799" y="233" width="9" height="9" rx="2" fill="#eab79f"/>
-<rect class="h" style="animation-delay:862ms" x="799" y="244" width="9" height="9" rx="2" fill="#eab79f"/>
-<rect class="h" style="animation-delay:862ms" x="799" y="255" width="9" height="9" rx="2" fill="#f3d9cc"/>
-<rect class="h" style="animation-delay:862ms" x="799" y="266" width="9" height="9" rx="2" fill="#eab79f"/>
-<rect class="h" style="animation-delay:884ms" x="810" y="200" width="9" height="9" rx="2" fill="#c96a47"/>
-<rect class="h" style="animation-delay:884ms" x="810" y="211" width="9" height="9" rx="2" fill="#df9174"/>
+<rect class="h" style="animation-delay:862ms" x="799" y="222" width="9" height="9" rx="2" fill="#df9174"/>
+<rect class="h" style="animation-delay:862ms" x="799" y="233" width="9" height="9" rx="2" fill="#c96a47"/>
+<rect class="h" style="animation-delay:862ms" x="799" y="244" width="9" height="9" rx="2" fill="#df9174"/>
+<rect class="h" style="animation-delay:862ms" x="799" y="255" width="9" height="9" rx="2" fill="#eab79f"/>
+<rect class="h" style="animation-delay:862ms" x="799" y="266" width="9" height="9" rx="2" fill="#c96a47"/>
+<rect class="h" style="animation-delay:884ms" x="810" y="200" width="9" height="9" rx="2" fill="#df9174"/>
+<rect class="h" style="animation-delay:884ms" x="810" y="211" width="9" height="9" rx="2" fill="#9c4a2c"/>
 <rect class="h" style="animation-delay:884ms" x="810" y="222" width="9" height="9" rx="2" fill="#df9174"/>
-<rect class="h" style="animation-delay:884ms" x="810" y="233" width="9" height="9" rx="2" fill="#c96a47"/>
-<rect class="h" style="animation-delay:884ms" x="810" y="244" width="9" height="9" rx="2" fill="#df9174"/>
-<rect class="h" style="animation-delay:884ms" x="810" y="255" width="9" height="9" rx="2" fill="#eab79f"/>
-<rect class="h" style="animation-delay:884ms" x="810" y="266" width="9" height="9" rx="2" fill="#c96a47"/>
+<rect class="h" style="animation-delay:884ms" x="810" y="233" width="9" height="9" rx="2" fill="#df9174"/>
+<rect class="h" style="animation-delay:884ms" x="810" y="244" width="9" height="9" rx="2" fill="#eab79f"/>
+<rect class="h" style="animation-delay:884ms" x="810" y="255" width="9" height="9" rx="2" fill="#f3d9cc"/>
+<rect class="h" style="animation-delay:884ms" x="810" y="266" width="9" height="9" rx="2" fill="#eab79f"/>
 <rect class="h" style="animation-delay:906ms" x="821" y="200" width="9" height="9" rx="2" fill="#df9174"/>
-<rect class="h" style="animation-delay:906ms" x="821" y="211" width="9" height="9" rx="2" fill="#9c4a2c"/>
-<rect class="h" style="animation-delay:906ms" x="821" y="222" width="9" height="9" rx="2" fill="#df9174"/>
-<rect class="h" style="animation-delay:906ms" x="821" y="233" width="9" height="9" rx="2" fill="#df9174"/>
-<rect class="h" style="animation-delay:906ms" x="821" y="244" width="9" height="9" rx="2" fill="#eab79f"/>
-<rect class="h" style="animation-delay:906ms" x="821" y="255" width="9" height="9" rx="2" fill="#f3d9cc"/>
-<rect class="h" style="animation-delay:906ms" x="821" y="266" width="9" height="9" rx="2" fill="#eab79f"/>
-<rect class="h" style="animation-delay:928ms" x="832" y="200" width="9" height="9" rx="2" fill="#df9174"/>
+<rect class="h" style="animation-delay:906ms" x="821" y="211" width="9" height="9" rx="2" fill="#c96a47"/>
+<rect class="h" style="animation-delay:906ms" x="821" y="222" width="9" height="9" rx="2" fill="#9c4a2c"/>
+<rect class="h" style="animation-delay:906ms" x="821" y="233" width="9" height="9" rx="2" fill="#eab79f"/>
+<rect class="h" style="animation-delay:906ms" x="821" y="244" width="9" height="9" rx="2" fill="#f3d9cc"/>
+<rect class="h" style="animation-delay:906ms" x="821" y="255" width="9" height="9" rx="2" fill="#df9174"/>
+<rect class="h" style="animation-delay:906ms" x="821" y="266" width="9" height="9" rx="2" fill="#c96a47"/>
+<rect class="h" style="animation-delay:928ms" x="832" y="200" width="9" height="9" rx="2" fill="#eab79f"/>
 <rect class="h" style="animation-delay:928ms" x="832" y="211" width="9" height="9" rx="2" fill="#c96a47"/>
-<rect class="h" style="animation-delay:928ms" x="832" y="222" width="9" height="9" rx="2" fill="#9c4a2c"/>
-<rect class="h" style="animation-delay:928ms" x="832" y="233" width="9" height="9" rx="2" fill="#f3d9cc"/>
-<rect class="h" style="animation-delay:928ms" x="832" y="244" width="9" height="9" rx="2" fill="#f3d9cc"/>
-<rect class="h" style="animation-delay:928ms" x="832" y="255" width="9" height="9" rx="2" fill="#df9174"/>
-<rect class="h" style="animation-delay:928ms" x="832" y="266" width="9" height="9" rx="2" fill="#c96a47"/>
-<rect class="h" style="animation-delay:950ms" x="843" y="200" width="9" height="9" rx="2" fill="#eab79f"/>
-<rect class="h" style="animation-delay:950ms" x="843" y="211" width="9" height="9" rx="2" fill="#c96a47"/>
-<rect class="h" style="animation-delay:950ms" x="843" y="222" width="9" height="9" rx="2" fill="#df9174"/>
-<rect class="h" style="animation-delay:950ms" x="843" y="233" width="9" height="9" rx="2" fill="#9c4a2c"/>
-<rect class="h" style="animation-delay:950ms" x="843" y="244" width="9" height="9" rx="2" fill="#9c4a2c"/>
-<rect class="h" style="animation-delay:950ms" x="843" y="255" width="9" height="9" rx="2" fill="#9c4a2c"/>
-<rect class="h" style="animation-delay:950ms" x="843" y="266" width="9" height="9" rx="2" fill="#f3d9cc"/>
+<rect class="h" style="animation-delay:928ms" x="832" y="222" width="9" height="9" rx="2" fill="#df9174"/>
+<rect class="h" style="animation-delay:928ms" x="832" y="233" width="9" height="9" rx="2" fill="#9c4a2c"/>
+<rect class="h" style="animation-delay:928ms" x="832" y="244" width="9" height="9" rx="2" fill="#9c4a2c"/>
+<rect class="h" style="animation-delay:928ms" x="832" y="255" width="9" height="9" rx="2" fill="#9c4a2c"/>
+<rect class="h" style="animation-delay:928ms" x="832" y="266" width="9" height="9" rx="2" fill="#f3d9cc"/>
+<rect class="h" style="animation-delay:950ms" x="843" y="200" width="9" height="9" rx="2" fill="#f3d9cc"/>
 <text x="562.0" y="209.0" font-size="10" font-weight="400" fill="#87867f" text-anchor="end">Mon</text>
 <text x="562.0" y="231.0" font-size="10" font-weight="400" fill="#87867f" text-anchor="end">Wed</text>
 <text x="562.0" y="253.0" font-size="10" font-weight="400" fill="#87867f" text-anchor="end">Fri</text>
-<text x="568.0" y="289.0" font-size="10" font-weight="400" fill="#87867f" text-anchor="start">Jun</text>
-<text x="623.0" y="289.0" font-size="10" font-weight="400" fill="#87867f" text-anchor="start">Jul</text>
-<text x="667.0" y="289.0" font-size="10" font-weight="400" fill="#87867f" text-anchor="start">Aug</text>
-<text x="722.0" y="289.0" font-size="10" font-weight="400" fill="#87867f" text-anchor="start">Sep</text>
-<text x="766.0" y="289.0" font-size="10" font-weight="400" fill="#87867f" text-anchor="start">Oct</text>
-<text x="810.0" y="289.0" font-size="10" font-weight="400" fill="#87867f" text-anchor="start">Nov</text>
+<text x="612.0" y="289.0" font-size="10" font-weight="400" fill="#87867f" text-anchor="start">Jul</text>
+<text x="656.0" y="289.0" font-size="10" font-weight="400" fill="#87867f" text-anchor="start">Aug</text>
+<text x="711.0" y="289.0" font-size="10" font-weight="400" fill="#87867f" text-anchor="start">Sep</text>
+<text x="755.0" y="289.0" font-size="10" font-weight="400" fill="#87867f" text-anchor="start">Oct</text>
+<text x="799.0" y="289.0" font-size="10" font-weight="400" fill="#87867f" text-anchor="start">Nov</text>
 <text x="568.0" y="316.0" font-size="10" font-weight="400" fill="#87867f" text-anchor="start">Less</text>
 <rect x="598" y="307" width="9" height="9" rx="2" fill="#efede5"/>
 <rect x="609" y="307" width="9" height="9" rx="2" fill="#f3d9cc"/>
@@ -268,9 +261,9 @@
 <rect x="653" y="307" width="9" height="9" rx="2" fill="#9c4a2c"/>
 <text x="668.0" y="316.0" font-size="10" font-weight="400" fill="#87867f" text-anchor="start">More</text>
 <text x="28.0" y="428.0" font-size="11" font-weight="400" fill="#87867f" text-anchor="start" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" letter-spacing="1">BY MODEL</text>
-<text x="852.0" y="428.0" font-size="11" font-weight="400" fill="#5e5d59" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">Claude Code 184B · Codex 1.70B · Antigravity 2.93B</text>
+<text x="852.0" y="428.0" font-size="11" font-weight="400" fill="#5e5d59" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">Claude Code 184B · Codex 1.70B · Antigravity 2.95B</text>
 <rect class="m" style="animation-delay:900ms" x="28.0" y="440" width="518.6" height="14" rx="4" fill="#d97757"/>
-<rect class="m" style="animation-delay:1020ms" x="548.6" y="440" width="150.7" height="14" rx="4" fill="#2a78d6"/>
+<rect class="m" style="animation-delay:1020ms" x="548.6" y="440" width="150.6" height="14" rx="4" fill="#2a78d6"/>
 <rect class="m" style="animation-delay:1140ms" x="701.2" y="440" width="148.8" height="14" rx="4" fill="#b8b5ab"/>
 <rect x="28.0" y="466" width="10" height="10" rx="2" fill="#d97757"/>
 <text x="44.0" y="475.0" font-size="12" font-weight="400" fill="#5e5d59" text-anchor="start">Opus 5.5  63.2%</text>
