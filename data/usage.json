@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-01T11:50+08:00",
+ "generated_at": "2026-12-01T12:50+08:00",
  "tz": "Asia/Shanghai",
  "totals": {
-  "input": 830760084,
-  "output": 891389429,
+  "input": 831376292,
+  "output": 891496090,
   "cache_write": 5010582486,
-  "cache_read": 183353091718,
-  "total": 190085823717,
-  "requests": 591658,
+  "cache_read": 183409584518,
+  "total": 190143039386,
+  "requests": 591951,
   "sessions": 2952
  },
  "sources": {
@@ -24,12 +24,12 @@
    "last_date": "2026-11-30"
   },
   "codex": {
-   "input": 33969468,
-   "output": 6620850,
+   "input": 34585676,
+   "output": 6727511,
    "cache_write": 0,
-   "cache_read": 1675016064,
-   "total": 1715606382,
-   "requests": 11151,
+   "cache_read": 1731508864,
+   "total": 1772822051,
+   "requests": 11444,
    "sessions": 134,
    "active_days": 21,
    "first_date": "2026-11-06",
@@ -59,8 +59,8 @@
   "anthropic/claude-opus-5.5": 462142133,
   "gpt-6.1-sol": 298228592,
   "gemini-4-hydrogen": 219265364,
+  "gpt-6.2-sol": 126873952,
   "claude-sonnet-5-5-medium": 91878246,
-  "gpt-6.2-sol": 69658283,
   "claude-sonnet-5-5": 57952173,
   "claude-opus-5-5-medium": 54804706,
   "claude-sonnet-5-5-high": 48663438,
@@ -654,15 +654,15 @@
   },
   {
    "date": "2026-12-01",
-   "input": 4323859,
-   "output": 69623,
+   "input": 4940067,
+   "output": 176284,
    "cache_write": 0,
-   "cache_read": 22591289,
-   "requests": 175,
+   "cache_read": 79084089,
+   "requests": 468,
    "sessions": 6,
-   "total": 26984771,
+   "total": 84200440,
    "by_source": {
-    "codex": 13084359,
+    "codex": 70300028,
     "agy": 13900412
    }
   }
