@@ -1,24 +1,24 @@
 {
- "generated_at": "2026-12-02T10:50+08:00",
+ "generated_at": "2026-12-02T11:50+08:00",
  "tz": "Asia/Shanghai",
  "totals": {
-  "input": 918533278,
-  "output": 896085226,
-  "cache_write": 5016753651,
-  "cache_read": 184227340208,
-  "total": 191058712363,
-  "requests": 596149,
-  "sessions": 2988
+  "input": 924012772,
+  "output": 896276746,
+  "cache_write": 5017623095,
+  "cache_read": 184254173672,
+  "total": 191092086285,
+  "requests": 596322,
+  "sessions": 2993
  },
  "sources": {
   "claude": {
-   "input": 301582023,
-   "output": 863363142,
-   "cache_write": 5016753651,
-   "cache_read": 179105195184,
-   "total": 185286894000,
-   "requests": 569264,
-   "sessions": 2724,
+   "input": 301582135,
+   "output": 863422914,
+   "cache_write": 5017623095,
+   "cache_read": 179121251380,
+   "total": 185303879524,
+   "requests": 569320,
+   "sessions": 2725,
    "active_days": 44,
    "first_date": "2026-10-20",
    "last_date": "2026-12-02"
@@ -36,20 +36,20 @@
    "last_date": "2026-12-01"
   },
   "agy": {
-   "input": 581737896,
-   "output": 25862664,
+   "input": 587217278,
+   "output": 25994412,
    "cache_write": 0,
-   "cache_read": 3291455360,
-   "total": 3899055920,
-   "requests": 14937,
-   "sessions": 127,
+   "cache_read": 3302232628,
+   "total": 3915444318,
+   "requests": 15054,
+   "sessions": 131,
    "active_days": 14,
    "first_date": "2026-11-17",
    "last_date": "2026-12-02"
   }
  },
  "models": {
-  "claude-opus-5-5": 119912467010,
+  "claude-opus-5-5": 119929452534,
   "claude-opus-5": 34985458961,
   "claude-fable-5-2": 28217255886,
   "gemini-4-carbon": 2874368382,
@@ -58,9 +58,9 @@
   "gpt-6-astra": 499394272,
   "anthropic/claude-opus-5.5": 462142133,
   "gpt-6.1-sol": 298228592,
-  "gpt-6.2-sol": 292145002,
-  "gemini-4-neon": 270545887,
-  "gemini-4-hydrogen": 235490562,
+  "gpt-6.2-sol": 296504549,
+  "gemini-4-neon": 279882059,
+  "gemini-4-hydrogen": 238183241,
   "claude-sonnet-5-5-medium": 105800693,
   "claude-sonnet-5-5": 57952173,
   "claude-opus-5-5-medium": 54804706,
@@ -656,31 +656,31 @@
   },
   {
    "date": "2026-12-01",
-   "input": 49197217,
-   "output": 2618809,
+   "input": 49480490,
+   "output": 2623147,
    "cache_write": 1748544,
-   "cache_read": 454477364,
-   "requests": 2632,
+   "cache_read": 454940858,
+   "requests": 2634,
    "sessions": 36,
-   "total": 508041934,
+   "total": 508793039,
    "by_source": {
     "claude": 72152319,
     "codex": 170240420,
-    "agy": 265649195
+    "agy": 266400300
    }
   },
   {
    "date": "2026-12-02",
-   "input": 42899836,
-   "output": 2146611,
-   "cache_write": 4422621,
-   "cache_read": 442362415,
-   "requests": 2034,
-   "sessions": 7,
-   "total": 491831483,
+   "input": 48096057,
+   "output": 2333793,
+   "cache_write": 5292065,
+   "cache_read": 468732385,
+   "requests": 2205,
+   "sessions": 12,
+   "total": 524454300,
    "by_source": {
-    "claude": 403516131,
-    "agy": 88315352
+    "claude": 420501655,
+    "agy": 103952645
    }
   }
  ]
