@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-02T07:50+08:00",
+ "generated_at": "2026-12-02T08:51+08:00",
  "tz": "Asia/Shanghai",
  "totals": {
-  "input": 917375211,
-  "output": 895847001,
-  "cache_write": 5016129041,
-  "cache_read": 184161109360,
-  "total": 190990460613,
-  "requests": 595940,
+  "input": 918116478,
+  "output": 895900997,
+  "cache_write": 5016264259,
+  "cache_read": 184177598421,
+  "total": 191007880155,
+  "requests": 595976,
   "sessions": 2988
  },
  "sources": {
   "claude": {
-   "input": 301581613,
-   "output": 863131672,
-   "cache_write": 5016129041,
-   "cache_read": 179039240938,
-   "total": 185220083264,
-   "requests": 569070,
+   "input": 301581675,
+   "output": 863181915,
+   "cache_write": 5016264259,
+   "cache_read": 179055453397,
+   "total": 185236481246,
+   "requests": 569101,
    "sessions": 2724,
    "active_days": 44,
    "first_date": "2026-10-20",
@@ -36,12 +36,12 @@
    "last_date": "2026-12-01"
   },
   "agy": {
-   "input": 580580239,
-   "output": 25855909,
+   "input": 581321444,
+   "output": 25859662,
    "cache_write": 0,
-   "cache_read": 3291178758,
-   "total": 3897614906,
-   "requests": 14922,
+   "cache_read": 3291455360,
+   "total": 3898636466,
+   "requests": 14927,
    "sessions": 127,
    "active_days": 14,
    "first_date": "2026-11-17",
@@ -49,7 +49,7 @@
   }
  },
  "models": {
-  "claude-opus-5-5": 119845656274,
+  "claude-opus-5-5": 119862054256,
   "claude-opus-5": 34985458961,
   "claude-fable-5-2": 28217255886,
   "gemini-4-carbon": 2874368382,
@@ -58,8 +58,8 @@
   "gpt-6-astra": 499394272,
   "anthropic/claude-opus-5.5": 462142133,
   "gpt-6.1-sol": 298228592,
-  "gpt-6.2-sol": 291262794,
-  "gemini-4-neon": 269987081,
+  "gpt-6.2-sol": 291725548,
+  "gemini-4-neon": 270545887,
   "gemini-4-hydrogen": 235490562,
   "claude-sonnet-5-5-medium": 105800693,
   "claude-sonnet-5-5": 57952173,
@@ -671,16 +671,16 @@
   },
   {
    "date": "2026-12-02",
-   "input": 41741769,
-   "output": 1908386,
-   "cache_write": 3798011,
-   "cache_read": 376131567,
-   "requests": 1825,
+   "input": 42483036,
+   "output": 1962382,
+   "cache_write": 3933229,
+   "cache_read": 392620628,
+   "requests": 1861,
    "sessions": 7,
-   "total": 423579733,
+   "total": 440999275,
    "by_source": {
-    "claude": 336705395,
-    "agy": 86874338
+    "claude": 353103377,
+    "agy": 87895898
    }
   }
  ]
