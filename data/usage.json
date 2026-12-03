@@ -1,24 +1,24 @@
 {
- "generated_at": "2026-12-03T15:52+08:00",
+ "generated_at": "2026-12-03T16:51+08:00",
  "tz": "Asia/Shanghai",
  "totals": {
-  "input": 967308613,
-  "output": 916747300,
-  "cache_write": 5080326801,
-  "cache_read": 190012322147,
-  "total": 196976704861,
-  "requests": 615387,
-  "sessions": 3034
+  "input": 969111435,
+  "output": 917415852,
+  "cache_write": 5082791428,
+  "cache_read": 190254028690,
+  "total": 197223347405,
+  "requests": 615968,
+  "sessions": 3035
  },
  "sources": {
   "claude": {
-   "input": 301617829,
-   "output": 882301902,
-   "cache_write": 5080326801,
-   "cache_read": 184559316055,
-   "total": 190823562587,
-   "requests": 586912,
-   "sessions": 2755,
+   "input": 301618875,
+   "output": 882878988,
+   "cache_write": 5082791428,
+   "cache_read": 184790551259,
+   "total": 191057840550,
+   "requests": 587428,
+   "sessions": 2756,
    "active_days": 45,
    "first_date": "2026-10-20",
    "last_date": "2026-12-03"
@@ -36,12 +36,12 @@
    "last_date": "2026-12-01"
   },
   "agy": {
-   "input": 630477425,
-   "output": 27585978,
+   "input": 632279201,
+   "output": 27677444,
    "cache_write": 0,
-   "cache_read": 3622316428,
-   "total": 4280379831,
-   "requests": 16527,
+   "cache_read": 3632787767,
+   "total": 4292744412,
+   "requests": 16592,
    "sessions": 142,
    "active_days": 15,
    "first_date": "2026-11-17",
@@ -49,7 +49,7 @@
   }
  },
  "models": {
-  "claude-opus-5-5": 125308521108,
+  "claude-opus-5-5": 125542799071,
   "claude-opus-5": 35126073450,
   "claude-fable-5-2": 28217255886,
   "gemini-4-carbon": 3060218488,
@@ -57,10 +57,10 @@
   "gpt-6.2-astra": 1091387475,
   "gpt-6-astra": 499394272,
   "anthropic/claude-opus-5.5": 462142133,
-  "gemini-4-neon": 407025717,
+  "gemini-4-neon": 415659647,
   "gpt-6.2-sol": 298535757,
   "gpt-6.1-sol": 298228592,
-  "gemini-4-hydrogen": 279819415,
+  "gemini-4-hydrogen": 283550066,
   "claude-sonnet-5-5-medium": 105800693,
   "claude-sonnet-5-5": 57952173,
   "claude-opus-5-5-medium": 54804706,
@@ -685,16 +685,16 @@
   },
   {
    "date": "2026-12-03",
-   "input": 28749412,
-   "output": 13397022,
-   "cache_write": 39651354,
-   "cache_read": 3866168374,
-   "requests": 12342,
-   "sessions": 21,
-   "total": 3947966162,
+   "input": 30552234,
+   "output": 14065574,
+   "cache_write": 42115981,
+   "cache_read": 4107874917,
+   "requests": 12923,
+   "sessions": 22,
+   "total": 4194608706,
    "by_source": {
-    "claude": 3719074410,
-    "agy": 228891752
+    "claude": 3953352373,
+    "agy": 241256333
    }
   }
  ]
