@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-03T07:52+08:00",
+ "generated_at": "2026-12-03T08:50+08:00",
  "tz": "Asia/Shanghai",
  "totals": {
-  "input": 952090364,
-  "output": 908843636,
-  "cache_write": 5055445450,
-  "cache_read": 187844395150,
-  "total": 194760774600,
-  "requests": 608176,
+  "input": 953228346,
+  "output": 909673704,
+  "cache_write": 5057708746,
+  "cache_read": 188038572811,
+  "total": 194959183607,
+  "requests": 608692,
   "sessions": 3029
  },
  "sources": {
   "claude": {
-   "input": 301603889,
-   "output": 874793227,
-   "cache_write": 5055445450,
-   "cache_read": 182477485414,
-   "total": 188709327980,
-   "requests": 580048,
+   "input": 301604933,
+   "output": 875620269,
+   "cache_write": 5057708746,
+   "cache_read": 182670287950,
+   "total": 188905221898,
+   "requests": 580557,
    "sessions": 2754,
    "active_days": 45,
    "first_date": "2026-10-20",
@@ -36,12 +36,12 @@
    "last_date": "2026-12-01"
   },
   "agy": {
-   "input": 615273116,
-   "output": 27190989,
+   "input": 616410054,
+   "output": 27194015,
    "cache_write": 0,
-   "cache_read": 3536220072,
-   "total": 4178684177,
-   "requests": 16180,
+   "cache_read": 3537595197,
+   "total": 4181199266,
+   "requests": 16187,
    "sessions": 138,
    "active_days": 15,
    "first_date": "2026-11-17",
@@ -49,10 +49,10 @@
   }
  },
  "models": {
-  "claude-opus-5-5": 123194286501,
+  "claude-opus-5-5": 123390180419,
   "claude-opus-5": 35126073450,
   "claude-fable-5-2": 28217255886,
-  "gemini-4-carbon": 2984624389,
+  "gemini-4-carbon": 2987139478,
   "claude-fable-5-1": 1560676156,
   "gpt-6.2-astra": 1091387475,
   "gpt-6-astra": 499394272,
@@ -685,16 +685,16 @@
   },
   {
    "date": "2026-12-03",
-   "input": 13251675,
-   "output": 5488380,
-   "cache_write": 14770003,
-   "cache_read": 1696847308,
-   "requests": 5125,
+   "input": 14389657,
+   "output": 6318448,
+   "cache_write": 17033299,
+   "cache_read": 1891024969,
+   "requests": 5641,
    "sessions": 16,
-   "total": 1730357366,
+   "total": 1928766373,
    "by_source": {
-    "claude": 1604839803,
-    "agy": 125517563
+    "claude": 1800733721,
+    "agy": 128032652
    }
   }
  ]
