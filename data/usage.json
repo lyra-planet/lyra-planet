@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-04T00:50+08:00",
+ "generated_at": "2026-12-04T01:50+08:00",
  "tz": "Asia/Shanghai",
  "totals": {
-  "input": 988056859,
-  "output": 922936526,
+  "input": 991103024,
+  "output": 923025666,
   "cache_write": 5099073186,
-  "cache_read": 191980510017,
-  "total": 198990576588,
-  "requests": 621112,
-  "sessions": 3041
+  "cache_read": 191986869018,
+  "total": 199000070894,
+  "requests": 621165,
+  "sessions": 3042
  },
  "sources": {
   "claude": {
@@ -36,13 +36,13 @@
    "last_date": "2026-12-01"
   },
   "agy": {
-   "input": 651215727,
-   "output": 28546648,
+   "input": 654261892,
+   "output": 28635788,
    "cache_write": 0,
-   "cache_read": 3751074676,
-   "total": 4430837051,
-   "requests": 17350,
-   "sessions": 152,
+   "cache_read": 3757433677,
+   "total": 4440331357,
+   "requests": 17403,
+   "sessions": 153,
    "active_days": 16,
    "first_date": "2026-11-17",
    "last_date": "2026-12-04"
@@ -56,9 +56,9 @@
   "claude-fable-5-1": 1560676156,
   "gpt-6.2-astra": 1091387475,
   "gpt-6-astra": 499394272,
-  "gemini-4-neon": 471130112,
+  "gemini-4-neon": 475266842,
   "anthropic/claude-opus-5.5": 462142133,
-  "gemini-4-hydrogen": 333118644,
+  "gemini-4-hydrogen": 334231117,
   "gpt-6.2-sol": 298535757,
   "gpt-6.1-sol": 298228592,
   "claude-sonnet-5-5-medium": 105800693,
@@ -67,7 +67,7 @@
   "claude-sonnet-5-5-high": 48663438,
   "claude-haiku-5-5": 44086084,
   "anthropic/claude-fable-5.1": 43827324,
-  "gpt-6.2-sol-fast": 30390474,
+  "gpt-6.2-sol-fast": 34635577,
   "anthropic/claude-opus-5": 2105939,
   "claude-opus-4-8": 922334,
   "gemini-4-hydrogen-tiered-high": 547466,
@@ -699,15 +699,15 @@
   },
   {
    "date": "2026-12-04",
-   "input": 7272203,
-   "output": 95812,
+   "input": 10318368,
+   "output": 184952,
    "cache_write": 0,
-   "cache_read": 15559810,
-   "requests": 199,
-   "sessions": 2,
-   "total": 22927825,
+   "cache_read": 21918811,
+   "requests": 252,
+   "sessions": 3,
+   "total": 32422131,
    "by_source": {
-    "agy": 22927825
+    "agy": 32422131
    }
   }
  ]
