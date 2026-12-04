@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-04T21:50+08:00",
+ "generated_at": "2026-12-04T22:50+08:00",
  "tz": "Asia/Shanghai",
  "totals": {
-  "input": 1037113207,
-  "output": 929653416,
+  "input": 1037559194,
+  "output": 929705367,
   "cache_write": 5099073549,
-  "cache_read": 192471498421,
-  "total": 199537338593,
-  "requests": 625114,
-  "sessions": 3053
+  "cache_read": 192479153120,
+  "total": 199545491230,
+  "requests": 625174,
+  "sessions": 3054
  },
  "sources": {
   "claude": {
@@ -24,24 +24,24 @@
    "last_date": "2026-12-03"
   },
   "codex": {
-   "input": 41044927,
-   "output": 7540096,
+   "input": 41247120,
+   "output": 7581663,
    "cache_write": 0,
-   "cache_read": 2081876096,
-   "total": 2130461119,
-   "requests": 13977,
-   "sessions": 141,
+   "cache_read": 2087166592,
+   "total": 2135995375,
+   "requests": 14025,
+   "sessions": 142,
    "active_days": 22,
    "first_date": "2026-11-06",
    "last_date": "2026-12-04"
   },
   "agy": {
-   "input": 694440505,
-   "output": 34582102,
+   "input": 694684299,
+   "output": 34592486,
    "cache_write": 0,
-   "cache_read": 3990327018,
-   "total": 4719349625,
-   "requests": 19322,
+   "cache_read": 3992691221,
+   "total": 4721968006,
+   "requests": 19334,
    "sessions": 160,
    "active_days": 16,
    "first_date": "2026-11-17",
@@ -55,8 +55,8 @@
   "gemini-4-carbon": 3080496302,
   "claude-fable-5-1": 1560676156,
   "gpt-6.2-astra": 1091387475,
-  "gpt-6-astra": 755523784,
-  "gemini-4-neon": 620717685,
+  "gpt-6-astra": 761058040,
+  "gemini-4-neon": 623336066,
   "anthropic/claude-opus-5.5": 462142133,
   "gemini-4-hydrogen": 373243766,
   "gpt-6.2-sol": 300104921,
@@ -699,16 +699,16 @@
   },
   {
    "date": "2026-12-04",
-   "input": 56762679,
-   "output": 6820648,
+   "input": 57208666,
+   "output": 6872599,
    "cache_write": 0,
-   "cache_read": 509621881,
-   "requests": 4209,
-   "sessions": 14,
-   "total": 573205208,
+   "cache_read": 517276580,
+   "requests": 4269,
+   "sessions": 15,
+   "total": 581357845,
    "by_source": {
-    "codex": 257698676,
-    "agy": 315506532
+    "codex": 263232932,
+    "agy": 318124913
    }
   }
  ]
