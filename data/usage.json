@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-04T15:50+08:00",
+ "generated_at": "2026-12-04T16:51+08:00",
  "tz": "Asia/Shanghai",
  "totals": {
-  "input": 1022094538,
-  "output": 927131385,
+  "input": 1028299237,
+  "output": 928833725,
   "cache_write": 5099073549,
-  "cache_read": 192173431299,
-  "total": 199221730771,
-  "requests": 622654,
+  "cache_read": 192209209379,
+  "total": 199265415890,
+  "requests": 623037,
   "sessions": 3051
  },
  "sources": {
@@ -24,24 +24,24 @@
    "last_date": "2026-12-03"
   },
   "codex": {
-   "input": 35790337,
-   "output": 6924744,
+   "input": 35854107,
+   "output": 6937895,
    "cache_write": 0,
-   "cache_read": 1847106944,
-   "total": 1889822025,
-   "requests": 12077,
+   "cache_read": 1850399744,
+   "total": 1893191746,
+   "requests": 12118,
    "sessions": 140,
    "active_days": 22,
    "first_date": "2026-11-06",
    "last_date": "2026-12-04"
   },
   "agy": {
-   "input": 684676426,
-   "output": 32675423,
+   "input": 690817355,
+   "output": 34364612,
    "cache_write": 0,
-   "cache_read": 3927029048,
-   "total": 4644380897,
-   "requests": 18762,
+   "cache_read": 3959514328,
+   "total": 4684696295,
+   "requests": 19104,
    "sessions": 159,
    "active_days": 16,
    "first_date": "2026-11-17",
@@ -55,10 +55,10 @@
   "gemini-4-carbon": 3072264654,
   "claude-fable-5-1": 1560676156,
   "gpt-6.2-astra": 1091387475,
-  "gemini-4-neon": 588299304,
-  "gpt-6-astra": 514884690,
+  "gemini-4-neon": 605051693,
+  "gpt-6-astra": 518254411,
   "anthropic/claude-opus-5.5": 462142133,
-  "gemini-4-hydrogen": 358337060,
+  "gemini-4-hydrogen": 363717757,
   "gpt-6.2-sol": 300104921,
   "gpt-6.1-sol": 298228592,
   "claude-sonnet-5-5-medium": 105800693,
@@ -66,9 +66,9 @@
   "claude-sonnet-5-5": 57952173,
   "claude-opus-5-5-medium": 54804706,
   "claude-sonnet-5-5-high": 48663438,
+  "gemini-4-hydrogen-tiered-high": 47007018,
   "claude-haiku-5-5": 44086084,
   "anthropic/claude-fable-5.1": 43827324,
-  "gemini-4-hydrogen-tiered-high": 28824706,
   "anthropic/claude-opus-5": 2105939,
   "claude-opus-4-8": 922334,
   "claude-sonnet-5-5-low": 300670,
@@ -699,16 +699,16 @@
   },
   {
    "date": "2026-12-04",
-   "input": 41744010,
-   "output": 4298617,
+   "input": 47948709,
+   "output": 6000957,
    "cache_write": 0,
-   "cache_read": 211554759,
-   "requests": 1749,
+   "cache_read": 247332839,
+   "requests": 2132,
    "sessions": 12,
-   "total": 257597386,
+   "total": 301282505,
    "by_source": {
-    "codex": 17059582,
-    "agy": 240537804
+    "codex": 20429303,
+    "agy": 280853202
    }
   }
  ]
