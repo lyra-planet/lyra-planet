@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-07T19:51+08:00",
+ "generated_at": "2026-12-07T20:51+08:00",
  "tz": "Asia/Shanghai",
  "totals": {
-  "input": 1140007006,
-  "output": 937898235,
+  "input": 1146321778,
+  "output": 938588600,
   "cache_write": 5099073549,
-  "cache_read": 194287204282,
-  "total": 201464183072,
-  "requests": 636413,
+  "cache_read": 194350505105,
+  "total": 201534489032,
+  "requests": 636730,
   "sessions": 3091
  },
  "sources": {
@@ -36,12 +36,12 @@
    "last_date": "2026-12-07"
   },
   "agy": {
-   "input": 784011415,
-   "output": 40587200,
+   "input": 790326187,
+   "output": 41277565,
    "cache_write": 0,
-   "cache_read": 4831643631,
-   "total": 5656242246,
-   "requests": 23592,
+   "cache_read": 4894944454,
+   "total": 5726548206,
+   "requests": 23909,
    "sessions": 189,
    "active_days": 19,
    "first_date": "2026-11-17",
@@ -56,12 +56,12 @@
   "claude-fable-5-1": 1560676156,
   "gpt-6-astra": 1507493031,
   "gpt-6.2-astra": 1329370086,
-  "gemini-4-hydrogen": 886270231,
-  "gemini-4-neon": 763177161,
+  "gemini-4-hydrogen": 906057622,
+  "gemini-4-neon": 772324846,
   "anthropic/claude-opus-5.5": 462142133,
   "gpt-6.2-sol": 300104921,
   "gpt-6.1-sol": 298228592,
-  "gemini-4-neon-r": 129293716,
+  "gemini-4-neon-r": 170664600,
   "claude-sonnet-5-5-medium": 109512626,
   "gpt-6.2-sol-fast": 73418816,
   "claude-sonnet-5-5": 57952173,
@@ -744,16 +744,16 @@
   },
   {
    "date": "2026-12-07",
-   "input": 62793322,
-   "output": 4147886,
+   "input": 69108094,
+   "output": 4838251,
    "cache_write": 0,
-   "cache_read": 905146709,
-   "requests": 5811,
+   "cache_read": 968447532,
+   "requests": 6128,
    "sessions": 15,
-   "total": 972087917,
+   "total": 1042393877,
    "by_source": {
     "codex": 596835855,
-    "agy": 375252062
+    "agy": 445558022
    }
   }
  ]
