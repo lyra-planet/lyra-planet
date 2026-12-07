@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-08T01:51+08:00",
+ "generated_at": "2026-12-08T02:51+08:00",
  "tz": "Asia/Shanghai",
  "totals": {
-  "input": 1166487519,
-  "output": 939301368,
+  "input": 1170589626,
+  "output": 939802996,
   "cache_write": 5099073549,
-  "cache_read": 194471980912,
-  "total": 201676843348,
-  "requests": 637347,
-  "sessions": 3094
+  "cache_read": 194547297047,
+  "total": 201756763218,
+  "requests": 637697,
+  "sessions": 3099
  },
  "sources": {
   "claude": {
@@ -24,25 +24,25 @@
    "last_date": "2026-12-03"
   },
   "codex": {
-   "input": 54367816,
-   "output": 9779817,
+   "input": 54903827,
+   "output": 9810826,
    "cache_write": 0,
-   "cache_read": 3056265344,
-   "total": 3120412977,
-   "requests": 21006,
-   "sessions": 150,
-   "active_days": 25,
+   "cache_read": 3073418880,
+   "total": 3138133533,
+   "requests": 21116,
+   "sessions": 153,
+   "active_days": 26,
    "first_date": "2026-11-06",
-   "last_date": "2026-12-07"
+   "last_date": "2026-12-08"
   },
   "agy": {
-   "input": 810491928,
-   "output": 41990333,
+   "input": 814058024,
+   "output": 42460952,
    "cache_write": 0,
-   "cache_read": 5016420261,
-   "total": 5868902522,
-   "requests": 24526,
-   "sessions": 192,
+   "cache_read": 5074582860,
+   "total": 5931101836,
+   "requests": 24766,
+   "sessions": 194,
    "active_days": 20,
    "first_date": "2026-11-17",
    "last_date": "2026-12-08"
@@ -54,14 +54,14 @@
   "claude-fable-5-2": 28217255886,
   "gemini-4-carbon": 3214360449,
   "claude-fable-5-1": 1560676156,
-  "gpt-6-astra": 1507493031,
-  "gpt-6.2-astra": 1329370086,
-  "gemini-4-hydrogen": 999725160,
-  "gemini-4-neon": 775441662,
+  "gpt-6-astra": 1523330677,
+  "gpt-6.2-astra": 1331252996,
+  "gemini-4-hydrogen": 1011568752,
+  "gemini-4-neon": 804554775,
   "anthropic/claude-opus-5.5": 462142133,
   "gpt-6.2-sol": 300104921,
   "gpt-6.1-sol": 298228592,
-  "gemini-4-neon-r": 216105881,
+  "gemini-4-neon-r": 237348490,
   "claude-sonnet-5-5-medium": 109512626,
   "gpt-6.2-sol-fast": 73418816,
   "claude-sonnet-5-5": 57952173,
@@ -758,15 +758,16 @@
   },
   {
    "date": "2026-12-08",
-   "input": 8751034,
-   "output": 292372,
+   "input": 12853141,
+   "output": 794000,
    "cache_write": 0,
-   "cache_read": 70155647,
-   "requests": 379,
-   "sessions": 3,
-   "total": 79199053,
+   "cache_read": 145471782,
+   "requests": 729,
+   "sessions": 8,
+   "total": 159118923,
    "by_source": {
-    "agy": 79199053
+    "codex": 17720556,
+    "agy": 141398367
    }
   }
  ]
