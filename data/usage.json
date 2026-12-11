@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-12T06:50+08:00",
+ "generated_at": "2026-12-12T07:51+08:00",
  "tz": "Asia/Shanghai",
  "totals": {
-  "input": 1735117331,
-  "output": 973826699,
+  "input": 1754945972,
+  "output": 975235628,
   "cache_write": 5099073549,
-  "cache_read": 198824550060,
-  "total": 206632567639,
-  "requests": 658223,
+  "cache_read": 198990908229,
+  "total": 206820163378,
+  "requests": 658946,
   "sessions": 3167
  },
  "sources": {
@@ -36,12 +36,12 @@
    "last_date": "2026-12-11"
   },
   "agy": {
-   "input": 1377921600,
-   "output": 76384208,
+   "input": 1397750241,
+   "output": 77793137,
    "cache_write": 0,
-   "cache_read": 9325701217,
-   "total": 10780007025,
-   "requests": 45056,
+   "cache_read": 9492059386,
+   "total": 10967602764,
+   "requests": 45779,
    "sessions": 266,
    "active_days": 24,
    "first_date": "2026-11-17",
@@ -52,9 +52,9 @@
   "claude-opus-5-5": 127172486370,
   "claude-opus-5": 35126073450,
   "claude-fable-5-2": 28217255886,
-  "gemini-4-hydrogen": 3620244156,
+  "gemini-4-hydrogen": 3791320460,
   "gemini-4-carbon": 3539254241,
-  "gemini-4-neon": 2091935501,
+  "gemini-4-neon": 2108454936,
   "claude-fable-5-1": 1560676156,
   "gpt-6-astra": 1526509731,
   "gpt-6.2-astra": 1354973174,
@@ -813,15 +813,15 @@
   },
   {
    "date": "2026-12-12",
-   "input": 103610305,
-   "output": 5337765,
+   "input": 123438946,
+   "output": 6746694,
    "cache_write": 0,
-   "cache_read": 669382509,
-   "requests": 2972,
+   "cache_read": 835740678,
+   "requests": 3695,
    "sessions": 8,
-   "total": 778330579,
+   "total": 965926318,
    "by_source": {
-    "agy": 778330579
+    "agy": 965926318
    }
   }
  ]
