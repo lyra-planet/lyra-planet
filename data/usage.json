@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-11T18:51+08:00",
+ "generated_at": "2026-12-11T19:50+08:00",
  "tz": "Asia/Shanghai",
  "totals": {
-  "input": 1590940301,
-  "output": 967683874,
+  "input": 1596894787,
+  "output": 967887540,
   "cache_write": 5099073549,
-  "cache_read": 197986279576,
-  "total": 205643977300,
-  "requests": 654392,
-  "sessions": 3154
+  "cache_read": 198023046887,
+  "total": 205686902763,
+  "requests": 654606,
+  "sessions": 3158
  },
  "sources": {
   "claude": {
@@ -24,25 +24,25 @@
    "last_date": "2026-12-03"
   },
   "codex": {
-   "input": 55538978,
-   "output": 9910285,
+   "input": 55567956,
+   "output": 9911273,
    "cache_write": 0,
-   "cache_read": 3099300864,
-   "total": 3164750127,
-   "requests": 21344,
-   "sessions": 154,
-   "active_days": 27,
+   "cache_read": 3099553536,
+   "total": 3165032765,
+   "requests": 21352,
+   "sessions": 155,
+   "active_days": 28,
    "first_date": "2026-11-06",
-   "last_date": "2026-12-09"
+   "last_date": "2026-12-11"
   },
   "agy": {
-   "input": 1233773548,
-   "output": 70242371,
+   "input": 1239699056,
+   "output": 70445049,
    "cache_write": 0,
-   "cache_read": 8487683405,
-   "total": 9791699324,
-   "requests": 41233,
-   "sessions": 254,
+   "cache_read": 8524198044,
+   "total": 9834342149,
+   "requests": 41439,
+   "sessions": 257,
    "active_days": 23,
    "first_date": "2026-11-17",
    "last_date": "2026-12-11"
@@ -53,11 +53,11 @@
   "claude-opus-5": 35126073450,
   "claude-fable-5-2": 28217255886,
   "gemini-4-carbon": 3516406884,
-  "gemini-4-hydrogen": 2760246130,
+  "gemini-4-hydrogen": 2802888955,
   "gemini-4-neon": 1986473183,
   "claude-fable-5-1": 1560676156,
   "gpt-6-astra": 1526509731,
-  "gpt-6.2-astra": 1354690536,
+  "gpt-6.2-astra": 1354973174,
   "gemini-4-neon-r": 824581657,
   "anthropic/claude-opus-5.5": 462142133,
   "gpt-6.2-sol": 300104921,
@@ -674,16 +674,16 @@
   },
   {
    "date": "2026-12-02",
-   "input": 62642623,
-   "output": 9407296,
+   "input": 62448218,
+   "output": 9401128,
    "cache_write": 28344417,
-   "cache_read": 2360749911,
-   "requests": 8928,
+   "cache_read": 2360065037,
+   "requests": 8921,
    "sessions": 34,
-   "total": 2461144247,
+   "total": 2460258800,
    "by_source": {
     "claude": 2221110308,
-    "agy": 240033939
+    "agy": 239148492
    }
   },
   {
@@ -786,28 +786,29 @@
   },
   {
    "date": "2026-12-10",
-   "input": 115697059,
-   "output": 6661265,
+   "input": 115684434,
+   "output": 6658091,
    "cache_write": 0,
-   "cache_read": 760727411,
-   "requests": 3791,
+   "cache_read": 759882935,
+   "requests": 3787,
    "sessions": 19,
-   "total": 883085735,
+   "total": 882225460,
    "by_source": {
-    "agy": 883085735
+    "agy": 882225460
    }
   },
   {
    "date": "2026-12-11",
-   "input": 86297489,
-   "output": 9825835,
+   "input": 92459005,
+   "output": 10038843,
    "cache_write": 0,
-   "cache_read": 1256881523,
-   "requests": 5253,
-   "sessions": 16,
-   "total": 1353004847,
+   "cache_read": 1295178184,
+   "requests": 5478,
+   "sessions": 20,
+   "total": 1397676032,
    "by_source": {
-    "agy": 1353004847
+    "codex": 282638,
+    "agy": 1397393394
    }
   }
  ]
