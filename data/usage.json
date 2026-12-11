@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-11T23:51+08:00",
+ "generated_at": "2026-12-12T00:52+08:00",
  "tz": "Asia/Shanghai",
  "totals": {
-  "input": 1631508054,
-  "output": 968464647,
+  "input": 1644322396,
+  "output": 969039941,
   "cache_write": 5099073549,
-  "cache_read": 198151141739,
-  "total": 205850187989,
-  "requests": 655236,
-  "sessions": 3159
+  "cache_read": 198240717270,
+  "total": 205953153156,
+  "requests": 655672,
+  "sessions": 3164
  },
  "sources": {
   "claude": {
@@ -36,24 +36,24 @@
    "last_date": "2026-12-11"
   },
   "agy": {
-   "input": 1274312323,
-   "output": 71022156,
+   "input": 1287126665,
+   "output": 71597450,
    "cache_write": 0,
-   "cache_read": 8652292896,
-   "total": 9997627375,
-   "requests": 42069,
-   "sessions": 258,
-   "active_days": 23,
+   "cache_read": 8741868427,
+   "total": 10100592542,
+   "requests": 42505,
+   "sessions": 263,
+   "active_days": 24,
    "first_date": "2026-11-17",
-   "last_date": "2026-12-11"
+   "last_date": "2026-12-12"
   }
  },
  "models": {
   "claude-opus-5-5": 127172486370,
   "claude-opus-5": 35126073450,
   "claude-fable-5-2": 28217255886,
-  "gemini-4-carbon": 3521490469,
-  "gemini-4-hydrogen": 2961090596,
+  "gemini-4-carbon": 3537319905,
+  "gemini-4-hydrogen": 3048226327,
   "gemini-4-neon": 1986473183,
   "claude-fable-5-1": 1560676156,
   "gpt-6-astra": 1526509731,
@@ -799,16 +799,29 @@
   },
   {
    "date": "2026-12-11",
-   "input": 127072272,
-   "output": 10615950,
+   "input": 127076724,
+   "output": 10645192,
    "cache_write": 0,
-   "cache_read": 1423273036,
-   "requests": 6108,
+   "cache_read": 1428035962,
+   "requests": 6125,
    "sessions": 21,
-   "total": 1560961258,
+   "total": 1565757878,
    "by_source": {
     "codex": 282638,
-    "agy": 1560678620
+    "agy": 1565475240
+   }
+  },
+  {
+   "date": "2026-12-12",
+   "input": 12809890,
+   "output": 546052,
+   "cache_write": 0,
+   "cache_read": 84812605,
+   "requests": 419,
+   "sessions": 5,
+   "total": 98168547,
+   "by_source": {
+    "agy": 98168547
    }
   }
  ]
