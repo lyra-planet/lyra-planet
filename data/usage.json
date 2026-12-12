@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-12T14:51+08:00",
+ "generated_at": "2026-12-12T15:51+08:00",
  "tz": "Asia/Shanghai",
  "totals": {
-  "input": 1846144348,
-  "output": 980005110,
+  "input": 1858197656,
+  "output": 980537115,
   "cache_write": 5099073549,
-  "cache_read": 199593842061,
-  "total": 207519065068,
-  "requests": 661462,
-  "sessions": 3171
+  "cache_read": 199668837251,
+  "total": 207606645571,
+  "requests": 661832,
+  "sessions": 3172
  },
  "sources": {
   "claude": {
@@ -24,24 +24,24 @@
    "last_date": "2026-12-03"
   },
   "codex": {
-   "input": 55578657,
-   "output": 9911278,
+   "input": 55775936,
+   "output": 9961350,
    "cache_write": 0,
-   "cache_read": 3099563008,
-   "total": 3165052943,
-   "requests": 21353,
-   "sessions": 156,
+   "cache_read": 3111348736,
+   "total": 3177086022,
+   "requests": 21440,
+   "sessions": 157,
    "active_days": 29,
    "first_date": "2026-11-06",
    "last_date": "2026-12-12"
   },
   "agy": {
-   "input": 1488937916,
-   "output": 82562614,
+   "input": 1500793945,
+   "output": 83044547,
    "cache_write": 0,
-   "cache_read": 10094983746,
-   "total": 11666484276,
-   "requests": 48294,
+   "cache_read": 10158193208,
+   "total": 11742031700,
+   "requests": 48577,
    "sessions": 269,
    "active_days": 24,
    "first_date": "2026-11-17",
@@ -52,9 +52,9 @@
   "claude-opus-5-5": 127172486370,
   "claude-opus-5": 35126073450,
   "claude-fable-5-2": 28217255886,
-  "gemini-4-hydrogen": 4360039423,
+  "gemini-4-hydrogen": 4418153291,
   "gemini-4-carbon": 3539254241,
-  "gemini-4-neon": 2238617485,
+  "gemini-4-neon": 2256051041,
   "claude-fable-5-1": 1560676156,
   "gpt-6-astra": 1526509731,
   "gpt-6.2-astra": 1354973174,
@@ -71,13 +71,13 @@
   "claude-haiku-5-5": 44086084,
   "anthropic/claude-fable-5.1": 43827324,
   "claude-opus-5-5-high": 13825120,
+  "gpt-6.3-astra": 12053257,
   "anthropic/claude-opus-5": 2105939,
   "claude-opus-4-8": 922334,
   "claude-sonnet-5-5-low": 300670,
   "gemini-pro-orchestrator": 69328,
   "gemini-flash-worker-agy": 43550,
-  "gemini-pro-orchestrator-neon": 31565,
-  "gpt-6.3-astra": 20178
+  "gemini-pro-orchestrator-neon": 31565
  },
  "days": [
   {
@@ -814,16 +814,16 @@
   },
   {
    "date": "2026-12-12",
-   "input": 215183075,
-   "output": 11572768,
+   "input": 227236383,
+   "output": 12104773,
    "cache_write": 0,
-   "cache_read": 1444263748,
-   "requests": 6233,
-   "sessions": 12,
-   "total": 1671019591,
+   "cache_read": 1519258938,
+   "requests": 6603,
+   "sessions": 13,
+   "total": 1758600094,
    "by_source": {
-    "codex": 20178,
-    "agy": 1670999413
+    "codex": 12053257,
+    "agy": 1746546837
    }
   }
  ]
