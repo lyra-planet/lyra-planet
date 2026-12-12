@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-12T22:53+08:00",
+ "generated_at": "2026-12-12T23:52+08:00",
  "tz": "Asia/Shanghai",
  "totals": {
-  "input": 1956616996,
-  "output": 986969627,
+  "input": 1965625701,
+  "output": 987719679,
   "cache_write": 5099073549,
-  "cache_read": 200669212485,
-  "total": 208711872657,
-  "requests": 666974,
-  "sessions": 3177
+  "cache_read": 200791062289,
+  "total": 208843481218,
+  "requests": 667561,
+  "sessions": 3180
  },
  "sources": {
   "claude": {
@@ -24,25 +24,25 @@
    "last_date": "2026-12-03"
   },
   "codex": {
-   "input": 60004319,
-   "output": 10835722,
+   "input": 60290967,
+   "output": 10952776,
    "cache_write": 0,
-   "cache_read": 3387259648,
-   "total": 3458099689,
-   "requests": 23621,
+   "cache_read": 3434183808,
+   "total": 3505427551,
+   "requests": 23914,
    "sessions": 160,
    "active_days": 29,
    "first_date": "2026-11-06",
    "last_date": "2026-12-12"
   },
   "agy": {
-   "input": 1594984902,
-   "output": 88602687,
+   "input": 1603706959,
+   "output": 89235685,
    "cache_write": 0,
-   "cache_read": 10882657530,
-   "total": 12566245119,
-   "requests": 51538,
-   "sessions": 271,
+   "cache_read": 10957583174,
+   "total": 12650525818,
+   "requests": 51832,
+   "sessions": 274,
    "active_days": 24,
    "first_date": "2026-11-17",
    "last_date": "2026-12-12"
@@ -52,17 +52,17 @@
   "claude-opus-5-5": 127172486370,
   "claude-opus-5": 35126073450,
   "claude-fable-5-2": 28217255886,
-  "gemini-4-hydrogen": 5065629881,
+  "gemini-4-hydrogen": 5125344799,
   "gemini-4-carbon": 3539254241,
-  "gemini-4-neon": 2432787870,
+  "gemini-4-neon": 2457353651,
   "gpt-6-astra": 1561762644,
   "claude-fable-5-1": 1560676156,
   "gpt-6.2-astra": 1360649613,
   "gemini-4-neon-r": 824581657,
   "anthropic/claude-opus-5.5": 462142133,
   "gpt-6.2-sol": 300104921,
+  "gpt-6.3-astra": 299465434,
   "gpt-6.1-sol": 298228592,
-  "gpt-6.3-astra": 252137572,
   "claude-sonnet-5-5-medium": 132752102,
   "gpt-6.2-sol-fast": 73418816,
   "gemini-4-hydrogen-tiered-high": 65298522,
@@ -814,16 +814,16 @@
   },
   {
    "date": "2026-12-12",
-   "input": 325661015,
-   "output": 18538594,
+   "input": 334669720,
+   "output": 19288646,
    "cache_write": 0,
-   "cache_read": 2520439581,
-   "requests": 11747,
-   "sessions": 18,
-   "total": 2864639190,
+   "cache_read": 2642289385,
+   "requests": 12334,
+   "sessions": 21,
+   "total": 2996247751,
    "by_source": {
-    "codex": 293066924,
-    "agy": 2571572266
+    "codex": 340394786,
+    "agy": 2655852965
    }
   }
  ]
