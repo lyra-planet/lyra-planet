@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-15T06:56+08:00",
+ "generated_at": "2026-12-15T07:52+08:00",
  "tz": "Asia/Shanghai",
  "totals": {
-  "input": 2331835993,
-  "output": 1032166926,
+  "input": 2332663030,
+  "output": 1032304434,
   "cache_write": 5099073549,
-  "cache_read": 207659595812,
-  "total": 216122672280,
-  "requests": 701078,
+  "cache_read": 207693723421,
+  "total": 216157764434,
+  "requests": 701239,
   "sessions": 3243
  },
  "sources": {
@@ -24,24 +24,24 @@
    "last_date": "2026-12-03"
   },
   "codex": {
-   "input": 82788767,
-   "output": 16539353,
+   "input": 83000747,
+   "output": 16580764,
    "cache_write": 0,
-   "cache_read": 5491729536,
-   "total": 5591057656,
-   "requests": 38284,
+   "cache_read": 5507539457,
+   "total": 5607120968,
+   "requests": 38394,
    "sessions": 164,
    "active_days": 32,
    "first_date": "2026-11-06",
    "last_date": "2026-12-15"
   },
   "agy": {
-   "input": 1947419451,
-   "output": 128096355,
+   "input": 1948034508,
+   "output": 128192452,
    "cache_write": 0,
-   "cache_read": 15768570969,
-   "total": 17844086775,
-   "requests": 70979,
+   "cache_read": 15786888657,
+   "total": 17863115617,
+   "requests": 71030,
    "sessions": 333,
    "active_days": 27,
    "first_date": "2026-11-17",
@@ -52,10 +52,10 @@
   "claude-opus-5-5": 127172486370,
   "claude-opus-5": 35126073450,
   "claude-fable-5-2": 28217255886,
-  "gemini-4-hydrogen": 8607038934,
+  "gemini-4-hydrogen": 8619253329,
   "gemini-4-neon": 3989255534,
-  "gemini-4-carbon": 3660195256,
-  "gpt-6.3-astra": 2384766316,
+  "gemini-4-carbon": 3667009703,
+  "gpt-6.3-astra": 2400829628,
   "gpt-6-astra": 1562091867,
   "claude-fable-5-1": 1560676156,
   "gpt-6.2-astra": 1360649613,
@@ -857,16 +857,16 @@
   },
   {
    "date": "2026-12-15",
-   "input": 44583446,
-   "output": 5213413,
+   "input": 45410483,
+   "output": 5350921,
    "cache_write": 0,
-   "cache_read": 727484402,
-   "requests": 3139,
+   "cache_read": 761612011,
+   "requests": 3300,
    "sessions": 9,
-   "total": 777281261,
+   "total": 812373415,
    "by_source": {
-    "codex": 103195942,
-    "agy": 674085319
+    "codex": 119259254,
+    "agy": 693114161
    }
   }
  ]
