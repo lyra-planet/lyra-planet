@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-14T21:55+08:00",
+ "generated_at": "2026-12-14T22:56+08:00",
  "tz": "Asia/Shanghai",
  "totals": {
-  "input": 2282498570,
-  "output": 1026237585,
+  "input": 2283971538,
+  "output": 1026530026,
   "cache_write": 5099073549,
-  "cache_read": 206791826613,
-  "total": 215199636317,
-  "requests": 697239,
+  "cache_read": 206858446288,
+  "total": 215268021401,
+  "requests": 697613,
   "sessions": 3234
  },
  "sources": {
@@ -24,24 +24,24 @@
    "last_date": "2026-12-03"
   },
   "codex": {
-   "input": 81393247,
-   "output": 16234208,
+   "input": 81658875,
+   "output": 16318845,
    "cache_write": 0,
-   "cache_read": 5332402176,
-   "total": 5430029631,
-   "requests": 37216,
+   "cache_read": 5369419392,
+   "total": 5467397112,
+   "requests": 37495,
    "sessions": 163,
    "active_days": 31,
    "first_date": "2026-11-06",
    "last_date": "2026-12-14"
   },
   "agy": {
-   "input": 1899477548,
-   "output": 122472159,
+   "input": 1900684888,
+   "output": 122679963,
    "cache_write": 0,
-   "cache_read": 15060129130,
-   "total": 17082078837,
-   "requests": 68208,
+   "cache_read": 15089731589,
+   "total": 17113096440,
+   "requests": 68303,
    "sessions": 325,
    "active_days": 26,
    "first_date": "2026-11-17",
@@ -52,10 +52,10 @@
   "claude-opus-5-5": 127172486370,
   "claude-opus-5": 35126073450,
   "claude-fable-5-2": 28217255886,
-  "gemini-4-hydrogen": 8004297377,
-  "gemini-4-neon": 3849085075,
-  "gemini-4-carbon": 3641099334,
-  "gpt-6.3-astra": 2223738291,
+  "gemini-4-hydrogen": 8024059602,
+  "gemini-4-neon": 3859031579,
+  "gemini-4-carbon": 3642408208,
+  "gpt-6.3-astra": 2261105772,
   "gpt-6-astra": 1562091867,
   "claude-fable-5-1": 1560676156,
   "gpt-6.2-astra": 1360649613,
@@ -843,16 +843,16 @@
   },
   {
    "date": "2026-12-14",
-   "input": 166998245,
-   "output": 23749639,
+   "input": 168471213,
+   "output": 24042080,
    "cache_write": 0,
-   "cache_read": 3324683509,
-   "requests": 16077,
+   "cache_read": 3391303184,
+   "requests": 16451,
    "sessions": 37,
-   "total": 3515431393,
+   "total": 3583816477,
    "by_source": {
-    "codex": 860683843,
-    "agy": 2654747550
+    "codex": 898051324,
+    "agy": 2685765153
    }
   }
  ]
