@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-17T00:50+08:00",
+ "generated_at": "2026-12-17T01:50+08:00",
  "tz": "Asia/Shanghai",
  "totals": {
-  "input": 2451920727,
-  "output": 1046957641,
+  "input": 2453882180,
+  "output": 1047216903,
   "cache_write": 5099073549,
-  "cache_read": 210375358857,
-  "total": 218973310774,
-  "requests": 712959,
-  "sessions": 3268
+  "cache_read": 210419853250,
+  "total": 219020025882,
+  "requests": 713191,
+  "sessions": 3271
  },
  "sources": {
   "claude": {
@@ -36,13 +36,13 @@
    "last_date": "2026-12-16"
   },
   "agy": {
-   "input": 2058848647,
-   "output": 141478993,
+   "input": 2060810100,
+   "output": 141738255,
    "cache_write": 0,
-   "cache_read": 17959392775,
-   "total": 20159720415,
-   "requests": 79096,
-   "sessions": 355,
+   "cache_read": 18003887168,
+   "total": 20206435523,
+   "requests": 79328,
+   "sessions": 358,
    "active_days": 29,
    "first_date": "2026-11-17",
    "last_date": "2026-12-17"
@@ -53,7 +53,7 @@
   "claude-opus-5": 35126073450,
   "claude-fable-5-2": 28217255886,
   "gemini-4-hydrogen": 9049175963,
-  "gemini-4-neon": 5819214877,
+  "gemini-4-neon": 5865929985,
   "gemini-4-carbon": 3703732524,
   "gpt-6.3-astra": 2487946475,
   "gpt-6-astra": 1860949387,
@@ -871,29 +871,29 @@
   },
   {
    "date": "2026-12-16",
-   "input": 57394584,
-   "output": 8769107,
+   "input": 57353708,
+   "output": 8744704,
    "cache_write": 0,
-   "cache_read": 1720644642,
-   "requests": 7834,
+   "cache_read": 1715898140,
+   "requests": 7823,
    "sessions": 16,
-   "total": 1786808333,
+   "total": 1781996552,
    "by_source": {
     "codex": 432504428,
-    "agy": 1354303905
+    "agy": 1349492124
    }
   },
   {
    "date": "2026-12-17",
-   "input": 2168831,
-   "output": 283902,
+   "input": 4171160,
+   "output": 567567,
    "cache_write": 0,
-   "cache_read": 67630509,
-   "requests": 215,
-   "sessions": 2,
-   "total": 70083242,
+   "cache_read": 116871404,
+   "requests": 458,
+   "sessions": 5,
+   "total": 121610131,
    "by_source": {
-    "agy": 70083242
+    "agy": 121610131
    }
   }
  ]
