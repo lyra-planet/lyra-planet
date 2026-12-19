@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-19T23:51+08:00",
+ "generated_at": "2026-12-20T00:52+08:00",
  "tz": "Asia/Shanghai",
  "totals": {
-  "input": 2687267921,
-  "output": 1083509589,
+  "input": 2692009731,
+  "output": 1084212376,
   "cache_write": 5099073549,
-  "cache_read": 215343959795,
-  "total": 224213810854,
-  "requests": 733995,
-  "sessions": 3331
+  "cache_read": 215498058894,
+  "total": 224373354550,
+  "requests": 734491,
+  "sessions": 3346
  },
  "sources": {
   "claude": {
@@ -36,24 +36,24 @@
    "last_date": "2026-12-18"
   },
   "agy": {
-   "input": 2292425339,
-   "output": 177811867,
+   "input": 2297167149,
+   "output": 178514654,
    "cache_write": 0,
-   "cache_read": 22843518772,
-   "total": 25313755978,
-   "requests": 99514,
-   "sessions": 419,
-   "active_days": 31,
+   "cache_read": 22997617871,
+   "total": 25473299674,
+   "requests": 100010,
+   "sessions": 434,
+   "active_days": 32,
    "first_date": "2026-11-17",
-   "last_date": "2026-12-19"
+   "last_date": "2026-12-20"
   }
  },
  "models": {
   "claude-opus-5-5": 127172486370,
   "claude-opus-5": 35126073450,
   "claude-fable-5-2": 28217255886,
-  "gemini-4-neon": 10235892181,
-  "gemini-4-hydrogen": 9752607503,
+  "gemini-4-neon": 10386625674,
+  "gemini-4-hydrogen": 9755510896,
   "gemini-4-carbon": 3703732524,
   "gpt-6.3-astra": 2574410992,
   "gpt-6-astra": 1860949387,
@@ -72,7 +72,7 @@
   "claude-sonnet-5-5-high": 48663438,
   "claude-haiku-5-5": 44086084,
   "anthropic/claude-fable-5.1": 43827324,
-  "gemini-4-helium": 31651856,
+  "gemini-4-helium": 37558666,
   "claude-opus-5-5-high": 13825120,
   "anthropic/claude-opus-5": 2105939,
   "claude-opus-4-8": 922334,
@@ -900,29 +900,42 @@
   },
   {
    "date": "2026-12-18",
-   "input": 76060561,
-   "output": 10488341,
+   "input": 76057702,
+   "output": 10487790,
    "cache_write": 0,
-   "cache_read": 1299057552,
-   "requests": 5737,
+   "cache_read": 1298967731,
+   "requests": 5736,
    "sessions": 20,
-   "total": 1385606454,
+   "total": 1385513223,
    "by_source": {
     "codex": 60766034,
-    "agy": 1324840420
+    "agy": 1324747189
    }
   },
   {
    "date": "2026-12-19",
-   "input": 99387314,
-   "output": 19173567,
+   "input": 100176449,
+   "output": 19264767,
    "cache_write": 0,
-   "cache_read": 2751667806,
-   "requests": 11362,
+   "cache_read": 2775743811,
+   "requests": 11431,
    "sessions": 32,
-   "total": 2870228687,
+   "total": 2895185027,
    "by_source": {
-    "agy": 2870228687
+    "agy": 2895185027
+   }
+  },
+  {
+   "date": "2026-12-20",
+   "input": 3955534,
+   "output": 612138,
+   "cache_write": 0,
+   "cache_read": 130112915,
+   "requests": 428,
+   "sessions": 15,
+   "total": 134680587,
+   "by_source": {
+    "agy": 134680587
    }
   }
  ]
