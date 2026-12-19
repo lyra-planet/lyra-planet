@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-20T01:51+08:00",
+ "generated_at": "2026-12-20T02:52+08:00",
  "tz": "Asia/Shanghai",
  "totals": {
-  "input": 2698452879,
-  "output": 1085369793,
+  "input": 2703707785,
+  "output": 1086900076,
   "cache_write": 5099073549,
-  "cache_read": 215667965311,
-  "total": 224550861532,
-  "requests": 735111,
-  "sessions": 3351
+  "cache_read": 215840287479,
+  "total": 224729968889,
+  "requests": 735889,
+  "sessions": 3352
  },
  "sources": {
   "claude": {
@@ -36,13 +36,13 @@
    "last_date": "2026-12-18"
   },
   "agy": {
-   "input": 2303610297,
-   "output": 179672071,
+   "input": 2308865203,
+   "output": 181202354,
    "cache_write": 0,
-   "cache_read": 23167524288,
-   "total": 25650806656,
-   "requests": 100630,
-   "sessions": 439,
+   "cache_read": 23339846456,
+   "total": 25829914013,
+   "requests": 101408,
+   "sessions": 440,
    "active_days": 32,
    "first_date": "2026-11-17",
    "last_date": "2026-12-20"
@@ -52,8 +52,8 @@
   "claude-opus-5-5": 127172486370,
   "claude-opus-5": 35126073450,
   "claude-fable-5-2": 28217255886,
-  "gemini-4-neon": 10557514340,
-  "gemini-4-hydrogen": 9762129212,
+  "gemini-4-neon": 10731287695,
+  "gemini-4-hydrogen": 9765734156,
   "gemini-4-carbon": 3703732524,
   "gpt-6.3-astra": 2574410992,
   "gpt-6-astra": 1860949387,
@@ -72,7 +72,7 @@
   "claude-sonnet-5-5-high": 48663438,
   "claude-haiku-5-5": 44086084,
   "anthropic/claude-fable-5.1": 43827324,
-  "gemini-4-helium": 37558666,
+  "gemini-4-helium": 39287724,
   "claude-opus-5-5-high": 13825120,
   "anthropic/claude-opus-5": 2105939,
   "claude-opus-4-8": 922334,
@@ -927,15 +927,15 @@
   },
   {
    "date": "2026-12-20",
-   "input": 10492346,
-   "output": 1802157,
+   "input": 15747252,
+   "output": 3332440,
    "cache_write": 0,
-   "cache_read": 310221703,
-   "requests": 1072,
-   "sessions": 20,
-   "total": 322516206,
+   "cache_read": 482543871,
+   "requests": 1850,
+   "sessions": 21,
+   "total": 501623563,
    "by_source": {
-    "agy": 322516206
+    "agy": 501623563
    }
   }
  ]
