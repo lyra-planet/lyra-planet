@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-21T13:53+08:00",
+ "generated_at": "2026-12-21T14:52+08:00",
  "tz": "Asia/Shanghai",
  "totals": {
-  "input": 2854742485,
-  "output": 1118259804,
+  "input": 2859786661,
+  "output": 1119402256,
   "cache_write": 5099073549,
-  "cache_read": 220237544269,
-  "total": 229309620107,
-  "requests": 752834,
-  "sessions": 3385
+  "cache_read": 220384264448,
+  "total": 229462526914,
+  "requests": 753404,
+  "sessions": 3386
  },
  "sources": {
   "claude": {
@@ -36,13 +36,13 @@
    "last_date": "2026-12-21"
   },
   "agy": {
-   "input": 2459877055,
-   "output": 212561928,
+   "input": 2464921231,
+   "output": 213704380,
    "cache_write": 0,
-   "cache_read": 27737103246,
-   "total": 30409542229,
-   "requests": 118352,
-   "sessions": 472,
+   "cache_read": 27883823425,
+   "total": 30562449036,
+   "requests": 118922,
+   "sessions": 473,
    "active_days": 33,
    "first_date": "2026-11-17",
    "last_date": "2026-12-21"
@@ -52,7 +52,7 @@
   "claude-opus-5-5": 127172486370,
   "claude-opus-5": 35126073450,
   "claude-fable-5-2": 28217255886,
-  "gemini-4-neon": 15120180110,
+  "gemini-4-neon": 15272757183,
   "gemini-4-hydrogen": 9912044907,
   "gemini-4-carbon": 3703732524,
   "gpt-6.3-astra": 2574410992,
@@ -66,7 +66,7 @@
   "claude-sonnet-5-5-medium": 132752102,
   "gemini-4-helium": 83528216,
   "gpt-6.2-sol-fast": 73418816,
-  "gemini-4-hydrogen-tiered-high": 68242632,
+  "gemini-4-hydrogen-tiered-high": 68572366,
   "gemini-4-hydrogen-tiered-xhigh": 58539235,
   "claude-sonnet-5-5": 57952173,
   "claude-opus-5-5-medium": 54804706,
@@ -915,15 +915,15 @@
   },
   {
    "date": "2026-12-19",
-   "input": 100080156,
-   "output": 19232072,
+   "input": 100074535,
+   "output": 19230462,
    "cache_write": 0,
-   "cache_read": 2765118421,
-   "requests": 11406,
+   "cache_read": 2764323074,
+   "requests": 11404,
    "sessions": 32,
-   "total": 2884430649,
+   "total": 2883628071,
    "by_source": {
-    "agy": 2884430649
+    "agy": 2883628071
    }
   },
   {
@@ -941,16 +941,16 @@
   },
   {
    "date": "2026-12-21",
-   "input": 64142149,
-   "output": 11734966,
+   "input": 69191946,
+   "output": 12879028,
    "cache_write": 0,
-   "cache_read": 1682201917,
-   "requests": 6596,
-   "sessions": 26,
-   "total": 1758079032,
+   "cache_read": 1829717443,
+   "requests": 7168,
+   "sessions": 27,
+   "total": 1911788417,
    "by_source": {
     "codex": 23002,
-    "agy": 1758056030
+    "agy": 1911765415
    }
   }
  ]
