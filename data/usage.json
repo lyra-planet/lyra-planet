@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-21T12:52+08:00",
+ "generated_at": "2026-12-21T13:53+08:00",
  "tz": "Asia/Shanghai",
  "totals": {
-  "input": 2847202168,
-  "output": 1117409092,
+  "input": 2854742485,
+  "output": 1118259804,
   "cache_write": 5099073549,
-  "cache_read": 220122141595,
-  "total": 229185826404,
-  "requests": 752363,
-  "sessions": 3384
+  "cache_read": 220237544269,
+  "total": 229309620107,
+  "requests": 752834,
+  "sessions": 3385
  },
  "sources": {
   "claude": {
@@ -36,13 +36,13 @@
    "last_date": "2026-12-21"
   },
   "agy": {
-   "input": 2452336738,
-   "output": 211711216,
+   "input": 2459877055,
+   "output": 212561928,
    "cache_write": 0,
-   "cache_read": 27621700572,
-   "total": 30285748526,
-   "requests": 117881,
-   "sessions": 471,
+   "cache_read": 27737103246,
+   "total": 30409542229,
+   "requests": 118352,
+   "sessions": 472,
    "active_days": 33,
    "first_date": "2026-11-17",
    "last_date": "2026-12-21"
@@ -52,7 +52,7 @@
   "claude-opus-5-5": 127172486370,
   "claude-opus-5": 35126073450,
   "claude-fable-5-2": 28217255886,
-  "gemini-4-neon": 14996386407,
+  "gemini-4-neon": 15120180110,
   "gemini-4-hydrogen": 9912044907,
   "gemini-4-carbon": 3703732524,
   "gpt-6.3-astra": 2574410992,
@@ -928,29 +928,29 @@
   },
   {
    "date": "2026-12-20",
-   "input": 102677845,
-   "output": 22967976,
+   "input": 102642432,
+   "output": 22957295,
    "cache_write": 0,
-   "cache_read": 3200758514,
-   "requests": 12213,
+   "cache_read": 3198021763,
+   "requests": 12200,
    "sessions": 28,
-   "total": 3326404335,
+   "total": 3323621490,
    "by_source": {
-    "agy": 3326404335
+    "agy": 3323621490
    }
   },
   {
    "date": "2026-12-21",
-   "input": 56566419,
-   "output": 10873573,
+   "input": 64142149,
+   "output": 11734966,
    "cache_write": 0,
-   "cache_read": 1564062492,
-   "requests": 6112,
-   "sessions": 25,
-   "total": 1631502484,
+   "cache_read": 1682201917,
+   "requests": 6596,
+   "sessions": 26,
+   "total": 1758079032,
    "by_source": {
     "codex": 23002,
-    "agy": 1631479482
+    "agy": 1758056030
    }
   }
  ]
