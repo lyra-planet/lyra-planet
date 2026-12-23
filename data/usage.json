@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-23T11:55+08:00",
+ "generated_at": "2026-12-23T12:56+08:00",
  "tz": "Asia/Shanghai",
  "totals": {
-  "input": 3207090372,
-  "output": 1194284489,
+  "input": 3216664259,
+  "output": 1196362736,
   "cache_write": 5099073549,
-  "cache_read": 228444979785,
-  "total": 237945428195,
-  "requests": 788028,
-  "sessions": 3447
+  "cache_read": 228648523923,
+  "total": 238160624467,
+  "requests": 789055,
+  "sessions": 3448
  },
  "sources": {
   "claude": {
@@ -36,13 +36,13 @@
    "last_date": "2026-12-21"
   },
   "agy": {
-   "input": 2812224942,
-   "output": 288586613,
+   "input": 2821798829,
+   "output": 290664860,
    "cache_write": 0,
-   "cache_read": 35944538762,
-   "total": 39045350317,
-   "requests": 153546,
-   "sessions": 534,
+   "cache_read": 36148082900,
+   "total": 39260546589,
+   "requests": 154573,
+   "sessions": 535,
    "active_days": 35,
    "first_date": "2026-11-17",
    "last_date": "2026-12-23"
@@ -52,8 +52,8 @@
   "claude-opus-5-5": 127172486370,
   "claude-opus-5": 35126073450,
   "claude-fable-5-2": 28217255886,
-  "gemini-4-neon": 23506758869,
-  "gemini-4-hydrogen": 10040047018,
+  "gemini-4-neon": 23709738515,
+  "gemini-4-hydrogen": 10052263644,
   "gemini-4-carbon": 3703732524,
   "gpt-6.3-astra": 2574410992,
   "gpt-6-astra": 1860949387,
@@ -955,28 +955,28 @@
   },
   {
    "date": "2026-12-22",
-   "input": 186546699,
-   "output": 41202128,
+   "input": 186544603,
+   "output": 41201541,
    "cache_write": 0,
-   "cache_read": 4494817776,
-   "requests": 18878,
+   "cache_read": 4494517375,
+   "requests": 18877,
    "sessions": 37,
-   "total": 4722566603,
+   "total": 4722263519,
    "by_source": {
-    "agy": 4722566603
+    "agy": 4722263519
    }
   },
   {
    "date": "2026-12-23",
-   "input": 125058854,
-   "output": 25591535,
+   "input": 134634837,
+   "output": 27670369,
    "cache_write": 0,
-   "cache_read": 2494485227,
-   "requests": 11764,
-   "sessions": 19,
-   "total": 2645135616,
+   "cache_read": 2698329766,
+   "requests": 12792,
+   "sessions": 20,
+   "total": 2860634972,
    "by_source": {
-    "agy": 2645135616
+    "agy": 2860634972
    }
   }
  ]
