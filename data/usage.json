@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-24T15:51+08:00",
+ "generated_at": "2026-12-24T16:50+08:00",
  "tz": "Asia/Shanghai",
  "totals": {
-  "input": 3280597320,
-  "output": 1205907346,
+  "input": 3283240948,
+  "output": 1206314323,
   "cache_write": 5099073549,
-  "cache_read": 229852027448,
-  "total": 239437605663,
-  "requests": 794118,
-  "sessions": 3473
+  "cache_read": 229904941708,
+  "total": 239493570528,
+  "requests": 794364,
+  "sessions": 3476
  },
  "sources": {
   "claude": {
@@ -36,13 +36,13 @@
    "last_date": "2026-12-21"
   },
   "agy": {
-   "input": 2885731890,
-   "output": 300209470,
+   "input": 2888375518,
+   "output": 300616447,
    "cache_write": 0,
-   "cache_read": 37351586425,
-   "total": 40537527785,
-   "requests": 159636,
-   "sessions": 560,
+   "cache_read": 37404500685,
+   "total": 40593492650,
+   "requests": 159882,
+   "sessions": 563,
    "active_days": 36,
    "first_date": "2026-11-17",
    "last_date": "2026-12-24"
@@ -52,8 +52,8 @@
   "claude-opus-5-5": 127172486370,
   "claude-opus-5": 35126073450,
   "claude-fable-5-2": 28217255886,
-  "gemini-4-neon": 24906852318,
-  "gemini-4-hydrogen": 10100706643,
+  "gemini-4-neon": 24938087213,
+  "gemini-4-hydrogen": 10111210567,
   "gemini-4-carbon": 3703732524,
   "gpt-6.3-astra": 2574410992,
   "gpt-6-astra": 1860949387,
@@ -63,9 +63,9 @@
   "anthropic/claude-opus-5.5": 462142133,
   "gpt-6.2-sol": 300104921,
   "gpt-6.1-sol": 298228592,
-  "gemini-4-helium": 230423982,
+  "gemini-4-helium": 236346009,
   "claude-sonnet-5-5-medium": 132752102,
-  "gemini-4-hydrogen-tiered-high": 73998478,
+  "gemini-4-hydrogen-tiered-high": 74119935,
   "gpt-6.2-sol-fast": 73418816,
   "gemini-4-hydrogen-tiered-xhigh": 58539235,
   "claude-sonnet-5-5": 57952173,
@@ -73,7 +73,7 @@
   "claude-sonnet-5-5-high": 48663438,
   "claude-haiku-5-5": 44086084,
   "anthropic/claude-fable-5.1": 43827324,
-  "claude-opus-5-5-high": 13825120,
+  "claude-opus-5-5-high": 22007682,
   "anthropic/claude-opus-5": 2105939,
   "claude-opus-4-8": 922334,
   "claude-sonnet-5-5-low": 300670,
@@ -981,15 +981,15 @@
   },
   {
    "date": "2026-12-24",
-   "input": 18651866,
-   "output": 1957586,
+   "input": 21295494,
+   "output": 2364563,
    "cache_write": 0,
-   "cache_read": 272450979,
-   "requests": 1164,
-   "sessions": 18,
-   "total": 293060431,
+   "cache_read": 325365239,
+   "requests": 1410,
+   "sessions": 21,
+   "total": 349025296,
    "by_source": {
-    "agy": 293060431
+    "agy": 349025296
    }
   }
  ]
