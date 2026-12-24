@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-24T16:50+08:00",
+ "generated_at": "2026-12-24T17:50+08:00",
  "tz": "Asia/Shanghai",
  "totals": {
-  "input": 3283240948,
-  "output": 1206314323,
+  "input": 3288166058,
+  "output": 1206658201,
   "cache_write": 5099073549,
-  "cache_read": 229904941708,
-  "total": 239493570528,
-  "requests": 794364,
+  "cache_read": 229955174187,
+  "total": 239549071995,
+  "requests": 794546,
   "sessions": 3476
  },
  "sources": {
@@ -36,12 +36,12 @@
    "last_date": "2026-12-21"
   },
   "agy": {
-   "input": 2888375518,
-   "output": 300616447,
+   "input": 2893300628,
+   "output": 300960325,
    "cache_write": 0,
-   "cache_read": 37404500685,
-   "total": 40593492650,
-   "requests": 159882,
+   "cache_read": 37454733164,
+   "total": 40648994117,
+   "requests": 160064,
    "sessions": 563,
    "active_days": 36,
    "first_date": "2026-11-17",
@@ -52,8 +52,8 @@
   "claude-opus-5-5": 127172486370,
   "claude-opus-5": 35126073450,
   "claude-fable-5-2": 28217255886,
-  "gemini-4-neon": 24938087213,
-  "gemini-4-hydrogen": 10111210567,
+  "gemini-4-neon": 24948651603,
+  "gemini-4-hydrogen": 10128984387,
   "gemini-4-carbon": 3703732524,
   "gpt-6.3-astra": 2574410992,
   "gpt-6-astra": 1860949387,
@@ -71,11 +71,12 @@
   "claude-sonnet-5-5": 57952173,
   "claude-opus-5-5-medium": 54804706,
   "claude-sonnet-5-5-high": 48663438,
+  "claude-opus-5-5-high": 48573031,
   "claude-haiku-5-5": 44086084,
   "anthropic/claude-fable-5.1": 43827324,
-  "claude-opus-5-5-high": 22007682,
   "anthropic/claude-opus-5": 2105939,
   "claude-opus-4-8": 922334,
+  "gemini-4-neon-s": 597908,
   "claude-sonnet-5-5-low": 300670,
   "gemini-pro-orchestrator": 69328,
   "gemini-flash-worker-agy": 43550,
@@ -981,15 +982,15 @@
   },
   {
    "date": "2026-12-24",
-   "input": 21295494,
-   "output": 2364563,
+   "input": 26220604,
+   "output": 2708441,
    "cache_write": 0,
-   "cache_read": 325365239,
-   "requests": 1410,
+   "cache_read": 375597718,
+   "requests": 1592,
    "sessions": 21,
-   "total": 349025296,
+   "total": 404526763,
    "by_source": {
-    "agy": 349025296
+    "agy": 404526763
    }
   }
  ]
