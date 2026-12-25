@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-26T00:51+08:00",
+ "generated_at": "2026-12-26T01:51+08:00",
  "tz": "Asia/Shanghai",
  "totals": {
-  "input": 3370158493,
-  "output": 1213857098,
+  "input": 3373295652,
+  "output": 1214252160,
   "cache_write": 5099073549,
-  "cache_read": 230859314874,
-  "total": 240542404014,
-  "requests": 798715,
-  "sessions": 3537
+  "cache_read": 230946133486,
+  "total": 240632754847,
+  "requests": 799281,
+  "sessions": 3538
  },
  "sources": {
   "claude": {
@@ -24,24 +24,24 @@
    "last_date": "2026-12-03"
   },
   "codex": {
-   "input": 94642081,
-   "output": 18370667,
+   "input": 95233621,
+   "output": 18495188,
    "cache_write": 0,
-   "cache_read": 6156742140,
-   "total": 6269754888,
-   "requests": 43177,
-   "sessions": 178,
+   "cache_read": 6207678548,
+   "total": 6321407357,
+   "requests": 43619,
+   "sessions": 179,
    "active_days": 39,
    "first_date": "2026-11-06",
    "last_date": "2026-12-26"
   },
   "agy": {
-   "input": 2973888637,
-   "output": 307955213,
+   "input": 2976434256,
+   "output": 308225754,
    "cache_write": 0,
-   "cache_read": 38303277427,
-   "total": 41585121277,
-   "requests": 163723,
+   "cache_read": 38339159631,
+   "total": 41623819641,
+   "requests": 163847,
    "sessions": 616,
    "active_days": 38,
    "first_date": "2026-11-17",
@@ -52,10 +52,10 @@
   "claude-opus-5-5": 127172486370,
   "claude-opus-5": 35126073450,
   "claude-fable-5-2": 28217255886,
-  "gemini-4-neon": 25127286830,
-  "gemini-4-hydrogen": 10519858340,
+  "gemini-4-neon": 25141186598,
+  "gemini-4-hydrogen": 10543289842,
   "gemini-4-carbon": 3703732524,
-  "gpt-6.3-astra": 2631575485,
+  "gpt-6.3-astra": 2683227954,
   "gpt-6-astra": 1860949387,
   "claude-fable-5-1": 1560676156,
   "gpt-6.2-astra": 1493616788,
@@ -64,7 +64,7 @@
   "claude-sonnet-5-5-medium": 330671931,
   "gpt-6.2-sol": 300104921,
   "gpt-6.1-sol": 298228592,
-  "gemini-4-helium": 288888148,
+  "gemini-4-helium": 290255242,
   "claude-opus-5-5-medium": 106316841,
   "gemini-4-hydrogen-tiered-high": 74119935,
   "gpt-6.2-sol-fast": 73418816,
@@ -1010,16 +1010,16 @@
   },
   {
    "date": "2026-12-26",
-   "input": 2363952,
-   "output": 401009,
+   "input": 5501111,
+   "output": 796071,
    "cache_write": 0,
-   "cache_read": 55215061,
-   "requests": 342,
-   "sessions": 4,
-   "total": 57980022,
+   "cache_read": 142033673,
+   "requests": 908,
+   "sessions": 5,
+   "total": 148330855,
    "by_source": {
-    "codex": 31000654,
-    "agy": 26979368
+    "codex": 82653123,
+    "agy": 65677732
    }
   }
  ]
