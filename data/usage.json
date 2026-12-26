@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-27T04:50+08:00",
+ "generated_at": "2026-12-27T05:50+08:00",
  "tz": "Asia/Shanghai",
  "totals": {
-  "input": 3381449778,
-  "output": 1214825238,
+  "input": 3383497072,
+  "output": 1214872555,
   "cache_write": 5099073549,
-  "cache_read": 231025777899,
-  "total": 240721126464,
-  "requests": 799703,
-  "sessions": 3541
+  "cache_read": 231029619392,
+  "total": 240727062568,
+  "requests": 799721,
+  "sessions": 3543
  },
  "sources": {
   "claude": {
@@ -36,24 +36,24 @@
    "last_date": "2026-12-26"
   },
   "agy": {
-   "input": 2984225828,
-   "output": 308746116,
+   "input": 2986273122,
+   "output": 308793433,
    "cache_write": 0,
-   "cache_read": 38388782676,
-   "total": 41681754620,
-   "requests": 164082,
-   "sessions": 618,
-   "active_days": 38,
+   "cache_read": 38392624169,
+   "total": 41687690724,
+   "requests": 164100,
+   "sessions": 620,
+   "active_days": 39,
    "first_date": "2026-11-17",
-   "last_date": "2026-12-26"
+   "last_date": "2026-12-27"
   }
  },
  "models": {
   "claude-opus-5-5": 127172486370,
   "claude-opus-5": 35126073450,
   "claude-fable-5-2": 28217255886,
-  "gemini-4-neon": 25157413594,
-  "gemini-4-hydrogen": 10584309597,
+  "gemini-4-neon": 25159714547,
+  "gemini-4-hydrogen": 10587944748,
   "gemini-4-carbon": 3703732524,
   "gpt-6.3-astra": 2713664592,
   "gpt-6-astra": 1860949387,
@@ -1010,16 +1010,29 @@
   },
   {
    "date": "2026-12-26",
-   "input": 16042455,
-   "output": 1439135,
+   "input": 15051877,
+   "output": 1415405,
    "cache_write": 0,
-   "cache_read": 235880799,
-   "requests": 1366,
+   "cache_read": 233150895,
+   "requests": 1350,
    "sessions": 8,
-   "total": 253362389,
+   "total": 249618177,
    "by_source": {
     "codex": 113089761,
-    "agy": 140272628
+    "agy": 136528416
+   }
+  },
+  {
+   "date": "2026-12-27",
+   "input": 3037872,
+   "output": 71047,
+   "cache_write": 0,
+   "cache_read": 6571397,
+   "requests": 34,
+   "sessions": 2,
+   "total": 9680316,
+   "by_source": {
+    "agy": 9680316
    }
   }
  ]
