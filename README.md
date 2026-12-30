@@ -41,18 +41,18 @@
 
 <!-- usage:start -->
 <details>
-<summary>Daily numbers (updated 2026-12-30 13:52, UTC+8)</summary>
+<summary>Daily numbers (updated 2026-12-30 14:53, UTC+8)</summary>
 
 | Agent | Total | Output | Cache read | API calls | Sessions |
 |---|--:|--:|--:|--:|--:|
 | Claude Code | 193B | 888M | 186B | 591,815 | 2,743 |
 | Codex | 6.35B | 18.5M | 6.24B | 43,806 | 180 |
-| Antigravity | 44.2B | 338M | 40.8B | 175,869 | 672 |
-| **Total** | **243B** | **1.24B** | **233B** | **811,490** | **3,595** |
+| Antigravity | 44.3B | 339M | 40.8B | 176,070 | 673 |
+| **Total** | **243B** | **1.24B** | **233B** | **811,691** | **3,596** |
 
 | Date | Total | Claude | Codex | Agy | Output | API calls | Sessions |
 |---|--:|--:|--:|--:|--:|--:|--:|
-| 2026-12-30 | 520M | — | — | 520M | 4.61M | 2,210 | 10 |
+| 2026-12-30 | 559M | — | — | 559M | 5.12M | 2,411 | 11 |
 | 2026-12-29 | 1.27B | — | — | 1.27B | 13.8M | 5,788 | 18 |
 | 2026-12-28 | 751M | — | — | 751M | 10.9M | 3,749 | 23 |
 | 2026-12-27 | 8.87M | — | — | 8.87M | 64.6k | 56 | 3 |
