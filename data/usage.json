@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-30T23:52+08:00",
+ "generated_at": "2026-12-31T00:54+08:00",
  "tz": "Asia/Shanghai",
  "totals": {
-  "input": 3541563556,
-  "output": 1252028146,
+  "input": 3544315815,
+  "output": 1252575314,
   "cache_write": 5099073549,
-  "cache_read": 234051353203,
-  "total": 243944018454,
-  "requests": 814833,
-  "sessions": 3603
+  "cache_read": 234117241426,
+  "total": 244013206104,
+  "requests": 815091,
+  "sessions": 3608
  },
  "sources": {
   "claude": {
@@ -36,22 +36,22 @@
    "last_date": "2026-12-26"
   },
   "agy": {
-   "input": 3144339606,
-   "output": 345949024,
+   "input": 3147091865,
+   "output": 346496192,
    "cache_write": 0,
-   "cache_read": 41414357980,
-   "total": 44904646610,
-   "requests": 179212,
-   "sessions": 680,
-   "active_days": 42,
+   "cache_read": 41480246203,
+   "total": 44973834260,
+   "requests": 179470,
+   "sessions": 685,
+   "active_days": 43,
    "first_date": "2026-11-17",
-   "last_date": "2026-12-30"
+   "last_date": "2026-12-31"
   }
  },
  "models": {
   "claude-opus-5-5": 127172486370,
   "claude-opus-5": 35126073450,
-  "gemini-4-neon": 28262685693,
+  "gemini-4-neon": 28326761555,
   "claude-fable-5-2": 28217255886,
   "gemini-4-hydrogen": 10587944748,
   "gemini-4-carbon": 3720170809,
@@ -61,7 +61,7 @@
   "gpt-6.2-astra": 1493616788,
   "gemini-4-neon-r": 824581657,
   "anthropic/claude-opus-5.5": 462142133,
-  "gemini-4-helium": 388321179,
+  "gemini-4-helium": 393432967,
   "claude-sonnet-5-5-medium": 330671931,
   "gpt-6.2-sol": 300104921,
   "gpt-6.1-sol": 298228592,
@@ -1063,15 +1063,28 @@
   },
   {
    "date": "2026-12-30",
-   "input": 59600384,
-   "output": 12402442,
+   "input": 59010259,
+   "output": 12413587,
    "cache_write": 0,
-   "cache_read": 1121342193,
-   "requests": 5553,
+   "cache_read": 1122285737,
+   "requests": 5554,
    "sessions": 18,
-   "total": 1193345019,
+   "total": 1193709583,
    "by_source": {
-    "agy": 1193345019
+    "agy": 1193709583
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "input": 3342384,
+   "output": 536023,
+   "cache_write": 0,
+   "cache_read": 64944679,
+   "requests": 257,
+   "sessions": 5,
+   "total": 68823086,
+   "by_source": {
+    "agy": 68823086
    }
   }
  ]
